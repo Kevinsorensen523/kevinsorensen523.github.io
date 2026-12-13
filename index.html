@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kevin Sorensen — Product Engineer (PHP/Laravel &amp; React)</title>
+<meta name="description" content="Product Engineer building SaaS and internal business platforms with Laravel and React/TypeScript. Based in Tangerang, Indonesia.">
+<meta property="og:title" content="Kevin Sorensen — Product Engineer">
+<meta property="og:description" content="I turn spreadsheet-heavy operations into software teams actually use.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F5F1;--ink:#16181C;--muted:#5C6067;--body:#4A4E55;--line:#DDDAD2;--accent:#0F766E;--accent-ink:#0F5F59}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink)}a:hover{color:#0A3F3B}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;margin:0}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px}.muted{color:var(--muted);font-size:14px}.accent{color:var(--accent-ink)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:28px 0;border-bottom:1px solid var(--line)}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px}.logo b{color:var(--accent)}
+nav .links{display:flex;flex-wrap:wrap;gap:24px;font-size:15px}nav .links a{color:var(--ink);text-decoration:none}nav .links a:hover{color:var(--accent-ink)}
+header{padding:88px 0 72px;display:flex;flex-direction:column;gap:28px}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+h1{font-weight:700;font-size:clamp(40px,6vw,76px);line-height:1.02;letter-spacing:-.02em;max-width:920px}
+.lead{margin:0;font-size:19px;line-height:1.6;color:var(--body);max-width:720px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{text-decoration:none;padding:14px 22px;border-radius:8px;font-weight:600;font-size:15px;border:1px solid var(--ink)}
+.btn.dark{background:var(--ink);color:var(--bg)}.btn.ghost{color:var(--ink)}.btn:hover{opacity:.85}
+.stats{display:flex;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{flex:1 1 220px;padding:32px 24px;display:flex;flex-direction:column;gap:6px;border-left:1px solid var(--line)}.stat:first-child{border-left:0;padding-left:0}
+.stat strong{font-family:'Space Grotesk',sans-serif;font-size:40px}.stat:first-child strong{color:var(--accent)}.stat span{font-size:14px;color:var(--body);line-height:1.5}
+section.block{padding:88px 0 40px;display:flex;flex-direction:column;gap:36px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+h2{font-size:44px;letter-spacing:-.01em}
+.grid{display:flex;flex-wrap:wrap;gap:20px}
+.card{flex:1 1 460px;min-width:0;background:#fff;border:1px solid #E3E0D8;border-radius:14px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.card h3{font-size:26px;line-height:1.2}.card h3 a{color:inherit;text-decoration:none}.card h3 a:hover{color:var(--accent-ink)}
+.card p,.what p{margin:0;font-size:15px;line-height:1.65;color:var(--body)}
+.card p.tag,.what p.tag{font-weight:500;color:#3A3E45}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pill{font-size:12px;font-weight:600;color:var(--accent-ink);background:#E3F0EE;padding:5px 10px;border-radius:999px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.chip{font-family:'JetBrains Mono',monospace;font-size:12px;color:#3A3E45;border:1px solid var(--line);padding:5px 9px;border-radius:6px}
+.chip.soft{font-family:Inter,sans-serif;font-size:13px;border:0;background:#F1EFE9;padding:6px 10px}
+.skill{flex:1 1 320px;padding:24px}.skill h4{font-size:17px}.skill .chips{padding-top:0;margin-top:0}
+.job{display:flex;flex-wrap:wrap;gap:12px 40px;padding:32px 0;border-top:1px solid var(--line)}
+.when{flex:1 1 240px;display:flex;flex-direction:column;gap:6px}
+.what{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px}.what h3{font-size:22px}
+.edu{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px 0;border-top:1px solid var(--line);margin-top:8px;font-size:15px}
+#contact{margin-top:64px;padding:72px 48px;background:var(--ink);color:var(--bg);border-radius:20px 20px 0 0;display:flex;flex-direction:column;gap:24px}
+#contact h2{font-size:clamp(32px,4.5vw,52px);line-height:1.1;max-width:760px}
+#contact .links{display:flex;flex-wrap:wrap;gap:16px 40px;font-size:16px}#contact a{color:#8FD3CB}#contact span{color:#C9CBCF}
+@media (max-width:640px){.stat{border-left:0;padding-left:0;border-top:1px solid var(--line)}.stat:first-child{border-top:0}#contact{padding:48px 24px}header{padding:56px 0 48px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><span class="logo">kevin<b>.</b>sorensen</span><div class="links"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header>
+<span class="eyebrow">Product Engineer · PHP/Laravel &amp; React/TypeScript</span>
+<h1>I turn spreadsheet-heavy operations into software teams actually use.</h1>
+<p class="lead">Kevin Sorensen — 4+ years building SaaS and internal business platforms from zero to production, across multi-channel operations, financial reconciliation and customer support. Backed by 400+ automated PHPUnit tests, so user-requested features ship same-day without regressions.</p>
+<div class="ctas"><a class="btn dark" href="mailto:kevinsorensen523@gmail.com">Get in touch</a><a class="btn ghost" href="https://github.com/kevinsorensen523">GitHub</a><span class="muted" style="padding-left:8px">Tangerang, Indonesia · UTC+7, overlaps CET/UTC</span></div>
+</header>
+<section class="stats">
+<div class="stat"><strong>6h → 10m</strong><span>Daily finance input, after replacing manual Excel copy-paste</span></div>
+<div class="stat"><strong>400+</strong><span>Automated PHPUnit tests across production systems</span></div>
+<div class="stat"><strong>1,000+</strong><span>Active users on the UMN Informatics academic portal</span></div>
+<div class="stat"><strong>Millions</strong><span>Sales, settlement and return records reconciled</span></div>
+</section>
+<section class="block" id="work"><div class="head"><h2>Production systems</h2><span class="mono muted">04 / built &amp; running</span></div><div class="grid"><article class="card"><div class="row"><span class="mono muted">01</span><span class="pill">Live SaaS</span></div><h3>ReportPro.id</h3><p class="tag">Multi-tenant real-estate commission SaaS</p><p>Database-per-tenant platform automating agent/principal commission splits and PPh tax rules with a bcmath engine. Closing-to-payout workflows, WhatsApp reminders, one-click Web/PDF/Excel statements, field-level audit trails that resolve branch disputes, and 2,000+ historical Excel records migrated. 357 test-first PHPUnit tests.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Inertia</span><span class="chip">React</span><span class="chip">TypeScript</span></div></article><article class="card"><div class="row"><span class="mono muted">02</span><span class="pill">Private network</span></div><h3>523Hub</h3><p class="tag">Multi-store operations, finance &amp; analytics hub</p><p>Upload-to-result ingestion for sales, returns and payouts with duplicate detection, validation warnings and safe rollbacks. Shopee API workers feed views, clicks and conversion funnels into margin and trend analytics, unsettled-payout tracking and a CS review-triage module. RBAC, daily backups, 59 PHPUnit suites.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">Node.js</span><span class="chip">React</span></div></article><article class="card"><div class="row"><span class="mono muted">03</span><span class="pill">Live portal</span></div><h3><a href="https://inf.umn.ac.id">inf.umn.ac.id</a></h3><p class="tag">UMN Informatics academic portal</p><p>Unified portal for 1,000+ students and lecturers replacing fragmented spreadsheets: campus SSO, a self-serve CMS, RPKPS syllabus and exam standardization, thesis guidance and achievement logs, and Expected Learning Outcome analytics. Frontend and backend served under one domain via Nginx reverse proxy.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Tailwind CSS</span><span class="chip">Nginx</span></div></article><article class="card"><div class="row"><span class="mono muted">04</span><span class="pill">Private network</span></div><h3>Rekona.id</h3><p class="tag">Marketplace profit &amp; settlement reconciliation</p><p>Multi-branch reconciliation product that ingests high-volume marketplace sales, fee and return reports across stores, matching millions of records to detect missing payouts and surface true SKU-level net margins.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MariaDB</span><span class="chip">Redis</span><span class="chip">Supervisor</span><span class="chip">React</span></div></article></div></section>
+<section class="block" id="experience"><h2>Experience</h2><div><div class="job"><div class="when"><span class="mono accent">Jun 2022 – Present</span><span class="muted">Tangerang, Indonesia</span></div><div class="what"><h3>Product &amp; Lead Software Engineer</h3><p class="tag">NowMe Indonesia</p><p>— Built 523Hub to replace manual seller-center Excel copy-pasting, cutting daily finance input from 5–6 hours to 5–10 minutes.</p><p>— Connected Shopee API workers and order data into cross-team product intelligence for Owner/Marketing, Finance and Customer Service, secured by RBAC and automated backups.</p></div></div><div class="job"><div class="when"><span class="mono accent">2025 – Present</span><span class="muted">Remote</span></div><div class="what"><h3>Founder &amp; Product Engineer</h3><p class="tag">Self-employed · ReportPro.id &amp; Rekona.id</p><p>— Designed, built and operate ReportPro.id, shipping user-requested features same-day on top of 357 test-first PHPUnit tests.</p><p>— Built Rekona.id to reconcile millions of sales, settlement and return records into SKU-level margins and payout discrepancies.</p></div></div><div class="job"><div class="when"><span class="mono accent">Jan 2025 – Sep 2025</span><span class="muted">Tangerang, Indonesia</span></div><div class="what"><h3>Full Stack Developer &amp; Lead Engineer</h3><p class="tag">Faculty of Engineering &amp; Informatics, Universitas Multimedia Nusantara</p><p>— Consolidated spreadsheets and disconnected tools into inf.umn.ac.id for 1,000+ active users.</p><p>— Built a self-serve CMS so staff publish without developers, integrated campus SSO, and deployed behind an Nginx reverse proxy.</p></div></div><div class="job"><div class="when"><span class="mono accent">Aug 2024 – Aug 2025</span><span class="muted">Tangerang, Indonesia</span></div><div class="what"><h3>Laboratory Teaching Assistant</h3><p class="tag">Universitas Multimedia Nusantara</p><p>— Taught undergraduate labs in Database Systems (data modeling, query optimization, CTEs) and Cross-Platform Development (PHP REST APIs with mobile apps and Firebase).</p></div></div></div></section>
+<section class="block" id="skills"><h2>Toolkit</h2><div class="grid"><div class="card skill"><h4>Backend &amp; Architecture</h4><div class="chips"><span class="chip soft">PHP</span><span class="chip soft">Laravel</span><span class="chip soft">OOP</span><span class="chip soft">SOLID</span><span class="chip soft">RESTful APIs</span><span class="chip soft">Webhooks</span><span class="chip soft">DB-per-tenant</span><span class="chip soft">Queue workers</span></div></div><div class="card skill"><h4>Databases &amp; Caching</h4><div class="chips"><span class="chip soft">MySQL</span><span class="chip soft">MariaDB</span><span class="chip soft">PostgreSQL</span><span class="chip soft">Redis</span><span class="chip soft">Atomic locks</span><span class="chip soft">Schema optimization</span></div></div><div class="card skill"><h4>AI Workflow &amp; Testing</h4><div class="chips"><span class="chip soft">Claude Code</span><span class="chip soft">PHPUnit</span><span class="chip soft">Test-first</span><span class="chip soft">GitHub Actions</span><span class="chip soft">Audit logging</span></div></div><div class="card skill"><h4>Frontend &amp; Full-Stack</h4><div class="chips"><span class="chip soft">React</span><span class="chip soft">TypeScript</span><span class="chip soft">Inertia.js</span><span class="chip soft">Blade</span><span class="chip soft">Vue.js</span><span class="chip soft">Tailwind CSS</span><span class="chip soft">Node.js</span><span class="chip soft">Playwright</span><span class="chip soft">Python</span></div></div><div class="card skill"><h4>DevOps &amp; Infrastructure</h4><div class="chips"><span class="chip soft">Docker</span><span class="chip soft">Git</span><span class="chip soft">Ubuntu</span><span class="chip soft">Nginx</span><span class="chip soft">Supervisor</span><span class="chip soft">Zero-downtime deploys</span></div></div></div>
+<div class="edu"><span><strong>B.Sc. Computer Science</strong> · Universitas Multimedia Nusantara · GPA 3.55 / 4.00</span><span class="mono muted">Aug 2021 – 2025</span></div></section>
+<section id="contact"><h2>Have a workflow still living in spreadsheets? Let’s build it.</h2>
+<div class="links"><a href="mailto:kevinsorensen523@gmail.com">kevinsorensen523@gmail.com</a><a href="https://github.com/kevinsorensen523">github.com/kevinsorensen523</a><span>+62 823-6252-3523</span></div></section>
+</div>
+</body>
+</html>
