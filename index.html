@@ -125,7 +125,7 @@ footer{background:var(--navy);color:#7D8BA3;font-size:13px}footer .wrap{padding-
 <div class="lb" role="dialog" aria-modal="true" aria-label="Project screenshots"><button class="x" aria-label="Close">×</button><button class="prev" aria-label="Previous">‹</button><img alt=""><button class="next" aria-label="Next">›</button><div class="cap"></div><div class="dots"></div></div>
 <script>
 (function(){
-  var MAX=8, lb=document.querySelector('.lb'), lbImg=lb.querySelector('img'), cap=lb.querySelector('.cap'), dots=lb.querySelector('.dots'), cur=[], idx=0, name='';
+  var MAX=14, lb=document.querySelector('.lb'), lbImg=lb.querySelector('img'), cap=lb.querySelector('.cap'), dots=lb.querySelector('.dots'), cur=[], idx=0, name='';
   function probe(src){return new Promise(function(r){var i=new Image();i.onload=function(){r(src)};i.onerror=function(){r(null)};i.src=src;});}
   document.querySelectorAll('.shot[data-key]').forEach(function(shot){
     var k=shot.dataset.key, imgs=[], c=null, im=null;
