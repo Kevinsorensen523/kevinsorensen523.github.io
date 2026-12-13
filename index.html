@@ -159,7 +159,17 @@ nav .links{align-items:center}
         c.textContent='1 / '+imgs.length+' · '+(window.__viewAll||'view all');
       }
     }
-    (function next(i){ if(i>MAX) return; probe('images/'+k+'-'+i+'.png?v='+'1797155368').then(function(src){ if(src){found(src); next(i+1);} }); })(1);
+    // Gambar pertama dimuat langsung sebagai <img> biasa (tidak menunggu probe), sisanya dicek berurutan.
+    var first=new Image(); first.alt=shot.dataset.name+' screenshot'; first.decoding='async';
+    first.onload=function(){ if(!im){ im=first; shot.appendChild(first); imgs.unshift(first.getAttribute('src')); found2(); next(2); } };
+    first.onerror=function(){};
+    first.src='images/'+k+'-1.png?v=1797155627';
+    function found2(){
+      shot.classList.add('has'); shot.tabIndex=0; shot.setAttribute('role','button'); shot.setAttribute('aria-label','View '+shot.dataset.name+' screenshots');
+      shot.addEventListener('click',open);
+      shot.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+    }
+    function next(i){ if(i>MAX) return; probe('images/'+k+'-'+i+'.png?v='+'1797155627').then(function(src){ if(src){ imgs.push(src); if(!c){c=document.createElement('span');c.className='count';shot.appendChild(c);} c.textContent='1 / '+imgs.length+' · '+(window.__viewAll||'view all'); next(i+1);} }); }
   });
   function show(){lbImg.src=cur[idx];lbImg.alt=name+' screenshot '+(idx+1);cap.innerHTML='<b>'+name+'</b>'+(idx+1)+' / '+cur.length;
     dots.innerHTML=cur.map(function(_,i){return '<i class="'+(i===idx?'on':'')+'"></i>'}).join('');
