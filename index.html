@@ -128,17 +128,21 @@ footer{background:var(--navy);color:#7D8BA3;font-size:13px}footer .wrap{padding-
   var MAX=6, lb=document.querySelector('.lb'), lbImg=lb.querySelector('img'), cap=lb.querySelector('.cap'), dots=lb.querySelector('.dots'), cur=[], idx=0, name='';
   function probe(src){return new Promise(function(r){var i=new Image();i.onload=function(){r(src)};i.onerror=function(){r(null)};i.src=src;});}
   document.querySelectorAll('.shot[data-key]').forEach(function(shot){
-    var k=shot.dataset.key, list=[];
-    for(var i=1;i<=MAX;i++) list.push(probe('images/'+k+'-'+i+'.png'));
-    Promise.all(list).then(function(res){
-      var imgs=res.filter(Boolean); if(!imgs.length) return;
-      var im=document.createElement('img'); im.src=imgs[0]; im.alt=shot.dataset.name+' screenshot'; shot.appendChild(im);
-      shot.classList.add('has'); shot.tabIndex=0; shot.setAttribute('role','button'); shot.setAttribute('aria-label','View '+shot.dataset.name+' screenshots');
-      if(imgs.length>1){var c=document.createElement('span');c.className='count';c.textContent='1 / '+imgs.length+' · view all';shot.appendChild(c);}
-      function open(){cur=imgs;idx=0;name=shot.dataset.name;show();lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.x').focus();}
-      shot.addEventListener('click',open);
-      shot.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
-    });
+    var k=shot.dataset.key, imgs=[], c=null, im=null;
+    function open(){cur=imgs;idx=0;name=shot.dataset.name;show();lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.x').focus();}
+    function found(src){
+      imgs.push(src);
+      if(imgs.length===1){
+        im=document.createElement('img'); im.src=src; im.alt=shot.dataset.name+' screenshot'; shot.appendChild(im);
+        shot.classList.add('has'); shot.tabIndex=0; shot.setAttribute('role','button'); shot.setAttribute('aria-label','View '+shot.dataset.name+' screenshots');
+        shot.addEventListener('click',open);
+        shot.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+      } else {
+        if(!c){c=document.createElement('span');c.className='count';shot.appendChild(c);}
+        c.textContent='1 / '+imgs.length+' · view all';
+      }
+    }
+    (function next(i){ if(i>MAX) return; probe('images/'+k+'-'+i+'.png').then(function(src){ if(src){found(src); next(i+1);} }); })(1);
   });
   function show(){lbImg.src=cur[idx];lbImg.alt=name+' screenshot '+(idx+1);cap.innerHTML='<b>'+name+'</b>'+(idx+1)+' / '+cur.length;
     dots.innerHTML=cur.map(function(_,i){return '<i class="'+(i===idx?'on':'')+'"></i>'}).join('');
