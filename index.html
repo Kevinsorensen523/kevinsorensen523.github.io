@@ -159,7 +159,7 @@ nav .links{align-items:center}
         c.textContent='1 / '+imgs.length+' · '+(window.__viewAll||'view all');
       }
     }
-    (function next(i){ if(i>MAX) return; probe('images/'+k+'-'+i+'.png').then(function(src){ if(src){found(src); next(i+1);} }); })(1);
+    (function next(i){ if(i>MAX) return; probe('images/'+k+'-'+i+'.png?v='+'1797155368').then(function(src){ if(src){found(src); next(i+1);} }); })(1);
   });
   function show(){lbImg.src=cur[idx];lbImg.alt=name+' screenshot '+(idx+1);cap.innerHTML='<b>'+name+'</b>'+(idx+1)+' / '+cur.length;
     dots.innerHTML=cur.map(function(_,i){return '<i class="'+(i===idx?'on':'')+'"></i>'}).join('');
