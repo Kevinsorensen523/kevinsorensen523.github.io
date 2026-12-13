@@ -11,58 +11,99 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F6F5F1;--ink:#16181C;--muted:#5C6067;--body:#4A4E55;--line:#DDDAD2;--accent:#0F766E;--accent-ink:#0F5F59}
+:root{--bg:#F5F7FA;--ink:#0F1B2D;--muted:#5B6678;--body:#46526A;--line:#E2E6EE;--navy:#0B1F3A;--navy2:#12305A;--teal:#2DD4BF;--teal-d:#0F766E;--amber:#FBBF24}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--accent-ink)}a:hover{color:#0A3F3B}
+a{color:var(--teal-d)}a:hover{color:#0B5A54}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;margin:0}
-.mono{font-family:'JetBrains Mono',monospace;font-size:13px}.muted{color:var(--muted);font-size:14px}.accent{color:var(--accent-ink)}
-nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:28px 0;border-bottom:1px solid var(--line)}
-.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px}.logo b{color:var(--accent)}
-nav .links{display:flex;flex-wrap:wrap;gap:24px;font-size:15px}nav .links a{color:var(--ink);text-decoration:none}nav .links a:hover{color:var(--accent-ink)}
-header{padding:88px 0 72px;display:flex;flex-direction:column;gap:28px}
-.eyebrow{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
-h1{font-weight:700;font-size:clamp(40px,6vw,76px);line-height:1.02;letter-spacing:-.02em;max-width:920px}
-.lead{margin:0;font-size:19px;line-height:1.6;color:var(--body);max-width:720px}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px}.muted{color:var(--muted);font-size:14px}.accent{color:var(--teal-d)}
+.hero{background:radial-gradient(1200px 500px at 85% -10%,#1B4A7A 0%,transparent 60%),linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);color:#E8EEF7}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:28px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px;color:#fff;text-decoration:none;letter-spacing:-.01em}.logo:hover{color:var(--teal)}
+nav .links{display:flex;flex-wrap:wrap;gap:24px;font-size:15px}nav .links a{color:#C7D3E6;text-decoration:none}nav .links a:hover{color:#fff}
+header{padding:88px 0 64px;display:flex;flex-direction:column;gap:28px}
+.eyebrow{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.3);padding:7px 12px;border-radius:999px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(45,212,191,.2)}
+h1{font-weight:700;font-size:clamp(40px,6vw,76px);line-height:1.04;letter-spacing:-.02em;max-width:920px;color:#fff}
+h1 em{font-style:normal;color:var(--teal)}
+.lead{margin:0;font-size:19px;line-height:1.6;color:#B9C6DA;max-width:720px}.lead strong{color:#fff;font-weight:600}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.btn{text-decoration:none;padding:14px 22px;border-radius:8px;font-weight:600;font-size:15px;border:1px solid var(--ink)}
-.btn.dark{background:var(--ink);color:var(--bg)}.btn.ghost{color:var(--ink)}.btn:hover{opacity:.85}
-.stats{display:flex;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.stat{flex:1 1 220px;padding:32px 24px;display:flex;flex-direction:column;gap:6px;border-left:1px solid var(--line)}.stat:first-child{border-left:0;padding-left:0}
-.stat strong{font-family:'Space Grotesk',sans-serif;font-size:40px}.stat:first-child strong{color:var(--accent)}.stat span{font-size:14px;color:var(--body);line-height:1.5}
+.btn{text-decoration:none;padding:14px 22px;border-radius:10px;font-weight:600;font-size:15px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:var(--teal);color:#062A27}.btn.primary:hover{background:#5EEAD4;color:#062A27}
+.btn.ghost{color:#fff;border:1px solid rgba(255,255,255,.3)}.btn.ghost:hover{background:rgba(255,255,255,.08);color:#fff}
+.loc{font-size:14px;color:#93A3BC;padding-left:8px}
+.stats{display:flex;flex-wrap:wrap;gap:16px;padding-bottom:72px}
+.stat{flex:1 1 220px;padding:24px;display:flex;flex-direction:column;gap:6px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px}
+.stat strong{font-family:'Space Grotesk',sans-serif;font-size:36px;color:#fff}.stat:first-child strong{color:var(--amber)}.stat span{font-size:14px;color:#AEBBD0;line-height:1.5}
 section.block{padding:88px 0 40px;display:flex;flex-direction:column;gap:36px}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.kicker{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-d);margin-bottom:10px;display:block}
 h2{font-size:44px;letter-spacing:-.01em}
 .grid{display:flex;flex-wrap:wrap;gap:20px}
-.card{flex:1 1 460px;min-width:0;background:#fff;border:1px solid #E3E0D8;border-radius:14px;padding:32px;display:flex;flex-direction:column;gap:14px}
-.card h3{font-size:26px;line-height:1.2}.card h3 a{color:inherit;text-decoration:none}.card h3 a:hover{color:var(--accent-ink)}
+.card{flex:1 1 460px;min-width:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px;box-shadow:0 1px 2px rgba(15,27,45,.04),0 8px 24px rgba(15,27,45,.04);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.card.proj::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c)}
+.card.proj:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(15,27,45,.05),0 16px 40px rgba(15,27,45,.1)}
+.card h3{font-size:26px;line-height:1.2}.card h3 a{color:inherit;text-decoration:none}.card h3 a:hover{color:var(--c)}
 .card p,.what p{margin:0;font-size:15px;line-height:1.65;color:var(--body)}
-.card p.tag,.what p.tag{font-weight:500;color:#3A3E45}
+.card p.tag{font-weight:600;color:var(--cd)}.what p.tag{font-weight:500;color:#2F3B52}
 .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.pill{font-size:12px;font-weight:600;color:var(--accent-ink);background:#E3F0EE;padding:5px 10px;border-radius:999px}
+.num{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:14px;color:var(--cd);background:var(--cs);width:36px;height:36px;border-radius:10px;display:grid;place-items:center}
+.pill{font-size:12px;font-weight:600;color:var(--cd);background:var(--cs);padding:5px 10px;border-radius:999px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
-.chip{font-family:'JetBrains Mono',monospace;font-size:12px;color:#3A3E45;border:1px solid var(--line);padding:5px 9px;border-radius:6px}
-.chip.soft{font-family:Inter,sans-serif;font-size:13px;border:0;background:#F1EFE9;padding:6px 10px}
-.skill{flex:1 1 320px;padding:24px}.skill h4{font-size:17px}.skill .chips{padding-top:0;margin-top:0}
-.job{display:flex;flex-wrap:wrap;gap:12px 40px;padding:32px 0;border-top:1px solid var(--line)}
-.when{flex:1 1 240px;display:flex;flex-direction:column;gap:6px}
-.what{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px}.what h3{font-size:22px}
-.edu{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px 0;border-top:1px solid var(--line);margin-top:8px;font-size:15px}
-#contact{margin-top:64px;padding:72px 48px;background:var(--ink);color:var(--bg);border-radius:20px 20px 0 0;display:flex;flex-direction:column;gap:24px}
-#contact h2{font-size:clamp(32px,4.5vw,52px);line-height:1.1;max-width:760px}
-#contact .links{display:flex;flex-wrap:wrap;gap:16px 40px;font-size:16px}#contact a{color:#8FD3CB}#contact span{color:#C9CBCF}
-@media (max-width:640px){.stat{border-left:0;padding-left:0;border-top:1px solid var(--line)}.stat:first-child{border-top:0}#contact{padding:48px 24px}header{padding:56px 0 48px}}
+.chip{font-family:'JetBrains Mono',monospace;font-size:12px;color:#2F3B52;background:#F1F4F9;padding:5px 9px;border-radius:6px}
+.skill{flex:1 1 320px;padding:24px;gap:16px}.skill h4{font-size:17px;display:flex;align-items:center;gap:10px}.skill h4 i{width:10px;height:10px;border-radius:3px;background:var(--c)}
+.skill .chips{padding-top:0;margin-top:0}.chip.soft{font-family:Inter,sans-serif;font-size:13px;background:var(--cs);color:var(--cd);padding:6px 10px}
+.timeline{position:relative}
+.job{display:flex;flex-wrap:wrap;gap:12px 40px;padding:28px 0 28px 28px;border-left:2px solid var(--line);position:relative}
+.job::before{content:"";position:absolute;left:-8px;top:34px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--teal-d)}
+.job:first-child::before{background:var(--teal-d);box-shadow:0 0 0 5px rgba(15,118,110,.15)}
+.when{flex:1 1 220px;display:flex;flex-direction:column;gap:6px}
+.what{flex:999 1 540px;min-width:0;display:flex;flex-direction:column;gap:10px}.what h3{font-size:22px}
+.edu{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:24px 28px;margin-top:8px;font-size:15px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.edu .cap{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#B45309;display:block;margin-bottom:4px}
+#contact{margin-top:72px;background:linear-gradient(135deg,var(--navy) 0%,#0F3B5C 55%,var(--teal-d) 130%);color:#fff}
+#contact .wrap{padding-top:80px;padding-bottom:80px;display:flex;flex-direction:column;gap:24px}
+#contact h2{font-size:clamp(32px,4.5vw,52px);line-height:1.1;max-width:760px}#contact h2 em{font-style:normal;color:var(--teal)}
+#contact .links{display:flex;flex-wrap:wrap;gap:16px 40px;font-size:16px}#contact a{color:#99F6E4}#contact a:hover{color:#fff}#contact span{color:#C7D3E6}
+footer{background:var(--navy);color:#7D8BA3;font-size:13px}footer .wrap{padding-top:20px;padding-bottom:20px}
+
+.shot{margin:-32px -32px 6px;aspect-ratio:16/10;background:linear-gradient(160deg,var(--cs) 0%,#fff 120%);border-bottom:1px solid var(--line);padding:22px 22px 0;display:flex;align-items:flex-end;position:relative;overflow:hidden}
+.win{width:100%;height:100%;background:#fff;border:1px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0;box-shadow:0 10px 30px rgba(15,27,45,.1);display:flex;flex-direction:column;overflow:hidden;position:relative}
+.bar{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--line);background:#F8FAFC}
+.bar i{width:8px;height:8px;border-radius:50%;background:#D7DCE5}.bar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#8692A6;background:#EEF1F6;padding:3px 10px;border-radius:5px}
+.ui{flex:1;display:flex;gap:10px;padding:12px;min-height:0}
+.side{width:22%;display:flex;flex-direction:column;gap:7px}.side b{height:8px;border-radius:3px;background:#EEF1F6}.side b:first-child{background:var(--c);opacity:.85;width:70%}
+.main{flex:1;display:flex;flex-direction:column;gap:9px;min-width:0}
+.kpis{display:flex;gap:8px}.kpis div{flex:1;height:34px;border-radius:6px;background:#F4F6FA;border:1px solid #EDF0F5;position:relative}.kpis div::after{content:"";position:absolute;left:8px;bottom:8px;width:45%;height:7px;border-radius:2px;background:var(--c);opacity:.55}
+.rows{display:flex;flex-direction:column;gap:6px}.rows b{height:9px;border-radius:3px;background:#EEF1F6}.rows b:nth-child(odd){width:92%}.rows b:nth-child(3n){background:var(--cs)}
+.bars{flex:1;display:flex;align-items:flex-end;gap:6px;min-height:40px;padding-top:6px;border-bottom:1px solid #EDF0F5}.bars b{flex:1;border-radius:3px 3px 0 0;background:var(--c);opacity:.75}.bars b:nth-child(even){opacity:.35}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tiles b{height:42px;border-radius:6px;background:#F4F6FA;border-top:3px solid var(--c)}
+.banner{height:46px;border-radius:6px;background:linear-gradient(90deg,var(--c),var(--cs));opacity:.85}
+.match{display:flex;flex-direction:column;gap:6px}.match div{display:flex;align-items:center;gap:6px}.match b{flex:1;height:9px;border-radius:3px;background:#EEF1F6}.match i{width:14px;height:14px;border-radius:50%;background:var(--c);opacity:.8}.match div:nth-child(3) i{background:#E11D48;opacity:.7}
+.shot img{position:absolute;inset:22px 22px 0;width:calc(100% - 44px);height:calc(100% - 22px);object-fit:cover;object-position:top;border-radius:10px 10px 0 0;border:1px solid var(--line);border-bottom:0;box-shadow:0 10px 30px rgba(15,27,45,.12);background:#fff}
+
+.shot.has{cursor:zoom-in}.shot .count{position:absolute;right:16px;bottom:12px;z-index:2;background:rgba(11,31,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 10px;border-radius:8px;display:flex;align-items:center;gap:6px;pointer-events:none}
+.shot.has:hover img{transform:scale(1.015)}.shot img{transition:transform .3s}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(6,14,28,.92);display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px}
+.lb.open{display:flex}.lb img{max-width:min(1200px,100%);max-height:78vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#fff}
+.lb .cap{color:#C7D3E6;font-size:14px}.lb .cap b{color:#fff;margin-right:8px}
+.lb button{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2);width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer;display:grid;place-items:center}
+.lb button:hover{background:rgba(255,255,255,.2)}.lb .x{top:20px;right:20px}.lb .prev{left:20px;top:50%}.lb .next{right:20px;top:50%}
+.lb .dots{display:flex;gap:8px}.lb .dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3)}.lb .dots i.on{background:var(--teal)}
+@media (max-width:640px){.lb .prev,.lb .next{top:auto;bottom:20px}.lb .prev{left:calc(50% - 60px)}.lb .next{right:calc(50% - 60px)}}
+@media (max-width:640px){.shot{margin:-24px -24px 6px;padding:14px 14px 0}.shot img{inset:14px 14px 0;width:calc(100% - 28px);height:calc(100% - 14px)}.card{padding:24px}header{padding:56px 0 40px}.stats{padding-bottom:48px}.job{padding-left:22px}}
 </style>
 </head>
-<body>
-<div class="wrap">
-<nav><span class="logo">kevin<b>.</b>sorensen</span><div class="links"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<body id="top">
+<div class="hero"><div class="wrap">
+<nav><a class="logo" href="#top">Kevin Sorensen</a><div class="links"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
 <header>
-<span class="eyebrow">Product Engineer · PHP/Laravel &amp; React/TypeScript</span>
-<h1>I turn spreadsheet-heavy operations into software teams actually use.</h1>
-<p class="lead">Kevin Sorensen — 4+ years building SaaS and internal business platforms from zero to production, across multi-channel operations, financial reconciliation and customer support. Backed by 400+ automated PHPUnit tests, so user-requested features ship same-day without regressions.</p>
-<div class="ctas"><a class="btn dark" href="mailto:kevinsorensen523@gmail.com">Get in touch</a><a class="btn ghost" href="https://github.com/kevinsorensen523">GitHub</a><span class="muted" style="padding-left:8px">Tangerang, Indonesia · UTC+7, overlaps CET/UTC</span></div>
+<span class="eyebrow"><i></i>Product Engineer · PHP/Laravel &amp; React/TypeScript</span>
+<h1>I turn spreadsheet-heavy operations into <em>software teams actually use.</em></h1>
+<p class="lead"><strong>Kevin Sorensen</strong> — 4+ years building SaaS and internal business platforms from zero to production, across multi-channel operations, financial reconciliation and customer support. Backed by 400+ automated PHPUnit tests, so user-requested features ship same-day without regressions.</p>
+<div class="ctas"><a class="btn primary" href="mailto:kevinsorensen523@gmail.com">Get in touch</a><a class="btn ghost" href="https://github.com/kevinsorensen523">GitHub</a><span class="loc">Tangerang, Indonesia · UTC+7, overlaps CET/UTC</span></div>
 </header>
 <section class="stats">
 <div class="stat"><strong>6h → 10m</strong><span>Daily finance input, after replacing manual Excel copy-paste</span></div>
@@ -70,12 +111,46 @@ h2{font-size:44px;letter-spacing:-.01em}
 <div class="stat"><strong>1,000+</strong><span>Active users on the UMN Informatics academic portal</span></div>
 <div class="stat"><strong>Millions</strong><span>Sales, settlement and return records reconciled</span></div>
 </section>
-<section class="block" id="work"><div class="head"><h2>Production systems</h2><span class="mono muted">04 / built &amp; running</span></div><div class="grid"><article class="card"><div class="row"><span class="mono muted">01</span><span class="pill">Live SaaS</span></div><h3>ReportPro.id</h3><p class="tag">Multi-tenant real-estate commission SaaS</p><p>Database-per-tenant platform automating agent/principal commission splits and PPh tax rules with a bcmath engine. Closing-to-payout workflows, WhatsApp reminders, one-click Web/PDF/Excel statements, field-level audit trails that resolve branch disputes, and 2,000+ historical Excel records migrated. 357 test-first PHPUnit tests.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Inertia</span><span class="chip">React</span><span class="chip">TypeScript</span></div></article><article class="card"><div class="row"><span class="mono muted">02</span><span class="pill">Private network</span></div><h3>523Hub</h3><p class="tag">Multi-store operations, finance &amp; analytics hub</p><p>Upload-to-result ingestion for sales, returns and payouts with duplicate detection, validation warnings and safe rollbacks. Shopee API workers feed views, clicks and conversion funnels into margin and trend analytics, unsettled-payout tracking and a CS review-triage module. RBAC, daily backups, 59 PHPUnit suites.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">Node.js</span><span class="chip">React</span></div></article><article class="card"><div class="row"><span class="mono muted">03</span><span class="pill">Live portal</span></div><h3><a href="https://inf.umn.ac.id">inf.umn.ac.id</a></h3><p class="tag">UMN Informatics academic portal</p><p>Unified portal for 1,000+ students and lecturers replacing fragmented spreadsheets: campus SSO, a self-serve CMS, RPKPS syllabus and exam standardization, thesis guidance and achievement logs, and Expected Learning Outcome analytics. Frontend and backend served under one domain via Nginx reverse proxy.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Tailwind CSS</span><span class="chip">Nginx</span></div></article><article class="card"><div class="row"><span class="mono muted">04</span><span class="pill">Private network</span></div><h3>Rekona.id</h3><p class="tag">Marketplace profit &amp; settlement reconciliation</p><p>Multi-branch reconciliation product that ingests high-volume marketplace sales, fee and return reports across stores, matching millions of records to detect missing payouts and surface true SKU-level net margins.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MariaDB</span><span class="chip">Redis</span><span class="chip">Supervisor</span><span class="chip">React</span></div></article></div></section>
-<section class="block" id="experience"><h2>Experience</h2><div><div class="job"><div class="when"><span class="mono accent">Jun 2022 – Present</span><span class="muted">Tangerang, Indonesia</span></div><div class="what"><h3>Product &amp; Lead Software Engineer</h3><p class="tag">NowMe Indonesia</p><p>— Built 523Hub to replace manual seller-center Excel copy-pasting, cutting daily finance input from 5–6 hours to 5–10 minutes.</p><p>— Connected Shopee API workers and order data into cross-team product intelligence for Owner/Marketing, Finance and Customer Service, secured by RBAC and automated backups.</p></div></div><div class="job"><div class="when"><span class="mono accent">2025 – Present</span><span class="muted">Remote</span></div><div class="what"><h3>Founder &amp; Product Engineer</h3><p class="tag">Self-employed · ReportPro.id &amp; Rekona.id</p><p>— Designed, built and operate ReportPro.id, shipping user-requested features same-day on top of 357 test-first PHPUnit tests.</p><p>— Built Rekona.id to reconcile millions of sales, settlement and return records into SKU-level margins and payout discrepancies.</p></div></div><div class="job"><div class="when"><span class="mono accent">Jan 2025 – Sep 2025</span><span class="muted">Tangerang, Indonesia</span></div><div class="what"><h3>Full Stack Developer &amp; Lead Engineer</h3><p class="tag">Faculty of Engineering &amp; Informatics, Universitas Multimedia Nusantara</p><p>— Consolidated spreadsheets and disconnected tools into inf.umn.ac.id for 1,000+ active users.</p><p>— Built a self-serve CMS so staff publish without developers, integrated campus SSO, and deployed behind an Nginx reverse proxy.</p></div></div><div class="job"><div class="when"><span class="mono accent">Aug 2024 – Aug 2025</span><span class="muted">Tangerang, Indonesia</span></div><div class="what"><h3>Laboratory Teaching Assistant</h3><p class="tag">Universitas Multimedia Nusantara</p><p>— Taught undergraduate labs in Database Systems (data modeling, query optimization, CTEs) and Cross-Platform Development (PHP REST APIs with mobile apps and Firebase).</p></div></div></div></section>
-<section class="block" id="skills"><h2>Toolkit</h2><div class="grid"><div class="card skill"><h4>Backend &amp; Architecture</h4><div class="chips"><span class="chip soft">PHP</span><span class="chip soft">Laravel</span><span class="chip soft">OOP</span><span class="chip soft">SOLID</span><span class="chip soft">RESTful APIs</span><span class="chip soft">Webhooks</span><span class="chip soft">DB-per-tenant</span><span class="chip soft">Queue workers</span></div></div><div class="card skill"><h4>Databases &amp; Caching</h4><div class="chips"><span class="chip soft">MySQL</span><span class="chip soft">MariaDB</span><span class="chip soft">PostgreSQL</span><span class="chip soft">Redis</span><span class="chip soft">Atomic locks</span><span class="chip soft">Schema optimization</span></div></div><div class="card skill"><h4>AI Workflow &amp; Testing</h4><div class="chips"><span class="chip soft">Claude Code</span><span class="chip soft">PHPUnit</span><span class="chip soft">Test-first</span><span class="chip soft">GitHub Actions</span><span class="chip soft">Audit logging</span></div></div><div class="card skill"><h4>Frontend &amp; Full-Stack</h4><div class="chips"><span class="chip soft">React</span><span class="chip soft">TypeScript</span><span class="chip soft">Inertia.js</span><span class="chip soft">Blade</span><span class="chip soft">Vue.js</span><span class="chip soft">Tailwind CSS</span><span class="chip soft">Node.js</span><span class="chip soft">Playwright</span><span class="chip soft">Python</span></div></div><div class="card skill"><h4>DevOps &amp; Infrastructure</h4><div class="chips"><span class="chip soft">Docker</span><span class="chip soft">Git</span><span class="chip soft">Ubuntu</span><span class="chip soft">Nginx</span><span class="chip soft">Supervisor</span><span class="chip soft">Zero-downtime deploys</span></div></div></div>
-<div class="edu"><span><strong>B.Sc. Computer Science</strong> · Universitas Multimedia Nusantara · GPA 3.55 / 4.00</span><span class="mono muted">Aug 2021 – 2025</span></div></section>
-<section id="contact"><h2>Have a workflow still living in spreadsheets? Let’s build it.</h2>
-<div class="links"><a href="mailto:kevinsorensen523@gmail.com">kevinsorensen523@gmail.com</a><a href="https://github.com/kevinsorensen523">github.com/kevinsorensen523</a><span>+62 823-6252-3523</span></div></section>
+</div></div>
+<div class="wrap">
+<section class="block" id="work"><div class="head"><div><span class="kicker">Selected work</span><h2>Production systems</h2></div><span class="mono muted">04 / built &amp; running</span></div><div class="grid"><article class="card proj" style="--c:#0D9488;--cd:#0F766E;--cs:#E6F7F5"><div class="shot" data-key="reportpro" data-name="ReportPro.id"><div class="win"><div class="bar"><i></i><i></i><i></i><span>reportpro.id</span></div><div class="ui"><div class="side"><b></b><b></b><b></b><b></b><b></b></div><div class="main"><div class="kpis"><div></div><div></div><div></div></div><div class="rows"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div></div></div></div><div class="row"><span class="num">01</span><span class="pill">Live SaaS</span></div><h3>ReportPro.id</h3><p class="tag">Multi-tenant real-estate commission SaaS</p><p>Database-per-tenant platform automating agent/principal commission splits and PPh tax rules with a bcmath engine. Closing-to-payout workflows, WhatsApp reminders, one-click Web/PDF/Excel statements, field-level audit trails that resolve branch disputes, and 2,000+ historical Excel records migrated. 357 test-first PHPUnit tests.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Inertia</span><span class="chip">React</span><span class="chip">TypeScript</span></div></article><article class="card proj" style="--c:#4F46E5;--cd:#4338CA;--cs:#EEF0FE"><div class="shot" data-key="523hub" data-name="523Hub"><div class="win"><div class="bar"><i></i><i></i><i></i><span>523hub · internal</span></div><div class="ui"><div class="side"><b></b><b></b><b></b><b></b><b></b></div><div class="main"><div class="kpis"><div></div><div></div><div></div><div></div></div><div class="bars"><b style="height:40%"></b><b style="height:65%"></b><b style="height:50%"></b><b style="height:80%"></b><b style="height:60%"></b><b style="height:95%"></b><b style="height:70%"></b><b style="height:85%"></b></div></div></div></div></div><div class="row"><span class="num">02</span><span class="pill">Private network</span></div><h3>523Hub</h3><p class="tag">Multi-store operations, finance &amp; analytics hub</p><p>Upload-to-result ingestion for sales, returns and payouts with duplicate detection, validation warnings and safe rollbacks. Shopee API workers feed views, clicks and conversion funnels into margin and trend analytics, unsettled-payout tracking and a CS review-triage module. RBAC, daily backups, 59 PHPUnit suites.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">Node.js</span><span class="chip">React</span></div></article><article class="card proj" style="--c:#0284C7;--cd:#0369A1;--cs:#E6F3FB"><div class="shot" data-key="inf-umn" data-name="inf.umn.ac.id"><div class="win"><div class="bar"><i></i><i></i><i></i><span>inf.umn.ac.id</span></div><div class="ui"><div class="main"><div class="banner"></div><div class="tiles"><b></b><b></b><b></b><b></b><b></b><b></b></div></div></div></div></div><div class="row"><span class="num">03</span><span class="pill">Live portal</span></div><h3><a href="https://inf.umn.ac.id">inf.umn.ac.id</a></h3><p class="tag">UMN Informatics academic portal</p><p>Unified portal for 1,000+ students and lecturers replacing fragmented spreadsheets: campus SSO, a self-serve CMS, RPKPS syllabus and exam standardization, thesis guidance and achievement logs, and Expected Learning Outcome analytics. Frontend and backend served under one domain via Nginx reverse proxy.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Tailwind CSS</span><span class="chip">Nginx</span></div></article><article class="card proj" style="--c:#D97706;--cd:#B45309;--cs:#FEF3E2"><div class="shot" data-key="rekona" data-name="Rekona.id"><div class="win"><div class="bar"><i></i><i></i><i></i><span>rekona.id</span></div><div class="ui"><div class="side"><b></b><b></b><b></b><b></b><b></b></div><div class="main"><div class="kpis"><div></div><div></div></div><div class="match"><div><i></i><b></b><b></b></div><div><i></i><b></b><b></b></div><div><i></i><b></b><b></b></div><div><i></i><b></b><b></b></div><div><i></i><b></b><b></b></div></div></div></div></div></div><div class="row"><span class="num">04</span><span class="pill">Private network</span></div><h3>Rekona.id</h3><p class="tag">Marketplace profit &amp; settlement reconciliation</p><p>Multi-branch reconciliation product that ingests high-volume marketplace sales, fee and return reports across stores, matching millions of records to detect missing payouts and surface true SKU-level net margins.</p><div class="chips"><span class="chip">Laravel</span><span class="chip">MariaDB</span><span class="chip">Redis</span><span class="chip">Supervisor</span><span class="chip">React</span></div></article></div></section>
+<section class="block" id="experience"><div><span class="kicker">Career</span><h2>Experience</h2></div><div class="timeline"><div class="job"><div class="when"><span class="mono accent">Jun 2022 – Present</span><span class="muted">Tangerang, Indonesia</span></div><div class="what"><h3>Product &amp; Lead Software Engineer</h3><p class="tag">NowMe Indonesia</p><p>— Built 523Hub to replace manual seller-center Excel copy-pasting, cutting daily finance input from 5–6 hours to 5–10 minutes.</p><p>— Connected Shopee API workers and order data into cross-team product intelligence for Owner/Marketing, Finance and Customer Service, secured by RBAC and automated backups.</p></div></div><div class="job"><div class="when"><span class="mono accent">2025 – Present</span><span class="muted">Remote</span></div><div class="what"><h3>Founder &amp; Product Engineer</h3><p class="tag">Self-employed · ReportPro.id &amp; Rekona.id</p><p>— Designed, built and operate ReportPro.id, shipping user-requested features same-day on top of 357 test-first PHPUnit tests.</p><p>— Built Rekona.id to reconcile millions of sales, settlement and return records into SKU-level margins and payout discrepancies.</p></div></div><div class="job"><div class="when"><span class="mono accent">Jan 2025 – Sep 2025</span><span class="muted">Tangerang, Indonesia</span></div><div class="what"><h3>Full Stack Developer &amp; Lead Engineer</h3><p class="tag">Faculty of Engineering &amp; Informatics, Universitas Multimedia Nusantara</p><p>— Consolidated spreadsheets and disconnected tools into inf.umn.ac.id for 1,000+ active users.</p><p>— Built a self-serve CMS so staff publish without developers, integrated campus SSO, and deployed behind an Nginx reverse proxy.</p></div></div><div class="job"><div class="when"><span class="mono accent">Aug 2024 – Aug 2025</span><span class="muted">Tangerang, Indonesia</span></div><div class="what"><h3>Laboratory Teaching Assistant</h3><p class="tag">Universitas Multimedia Nusantara</p><p>— Taught undergraduate labs in Database Systems (data modeling, query optimization, CTEs) and Cross-Platform Development (PHP REST APIs with mobile apps and Firebase).</p></div></div></div></section>
+<section class="block" id="skills"><div><span class="kicker">Stack</span><h2>Toolkit</h2></div><div class="grid"><div class="card skill" style="--c:#0D9488;--cd:#0F766E;--cs:#E6F7F5"><h4><i></i>Backend &amp; Architecture</h4><div class="chips"><span class="chip soft">PHP</span><span class="chip soft">Laravel</span><span class="chip soft">OOP</span><span class="chip soft">SOLID</span><span class="chip soft">RESTful APIs</span><span class="chip soft">Webhooks</span><span class="chip soft">DB-per-tenant</span><span class="chip soft">Queue workers</span></div></div><div class="card skill" style="--c:#4F46E5;--cd:#4338CA;--cs:#EEF0FE"><h4><i></i>Databases &amp; Caching</h4><div class="chips"><span class="chip soft">MySQL</span><span class="chip soft">MariaDB</span><span class="chip soft">PostgreSQL</span><span class="chip soft">Redis</span><span class="chip soft">Atomic locks</span><span class="chip soft">Schema optimization</span></div></div><div class="card skill" style="--c:#0284C7;--cd:#0369A1;--cs:#E6F3FB"><h4><i></i>AI Workflow &amp; Testing</h4><div class="chips"><span class="chip soft">Claude Code</span><span class="chip soft">PHPUnit</span><span class="chip soft">Test-first</span><span class="chip soft">GitHub Actions</span><span class="chip soft">Audit logging</span></div></div><div class="card skill" style="--c:#D97706;--cd:#B45309;--cs:#FEF3E2"><h4><i></i>Frontend &amp; Full-Stack</h4><div class="chips"><span class="chip soft">React</span><span class="chip soft">TypeScript</span><span class="chip soft">Inertia.js</span><span class="chip soft">Blade</span><span class="chip soft">Vue.js</span><span class="chip soft">Tailwind CSS</span><span class="chip soft">Node.js</span><span class="chip soft">Playwright</span><span class="chip soft">Python</span></div></div><div class="card skill" style="--c:#475569;--cd:#334155;--cs:#EEF1F5"><h4><i></i>DevOps &amp; Infrastructure</h4><div class="chips"><span class="chip soft">Docker</span><span class="chip soft">Git</span><span class="chip soft">Ubuntu</span><span class="chip soft">Nginx</span><span class="chip soft">Supervisor</span><span class="chip soft">Zero-downtime deploys</span></div></div></div>
+<div class="edu"><div><span class="cap">Education</span><strong>B.Sc. Computer Science</strong> · Universitas Multimedia Nusantara · GPA 3.55 / 4.00</div><span class="mono muted">Aug 2021 – 2025</span></div></section>
 </div>
+<section id="contact"><div class="wrap"><span class="kicker" style="color:#5EEAD4">Contact</span><h2>Have a workflow still living in spreadsheets? <em>Let’s build it.</em></h2>
+<div class="links"><a href="mailto:kevinsorensen523@gmail.com">kevinsorensen523@gmail.com</a><a href="https://github.com/kevinsorensen523">github.com/kevinsorensen523</a><span>+62 823-6252-3523</span></div></div></section>
+<footer><div class="wrap">© 2026 Kevin Sorensen</div></footer>
+
+<div class="lb" role="dialog" aria-modal="true" aria-label="Project screenshots"><button class="x" aria-label="Close">×</button><button class="prev" aria-label="Previous">‹</button><img alt=""><button class="next" aria-label="Next">›</button><div class="cap"></div><div class="dots"></div></div>
+<script>
+(function(){
+  var MAX=6, lb=document.querySelector('.lb'), lbImg=lb.querySelector('img'), cap=lb.querySelector('.cap'), dots=lb.querySelector('.dots'), cur=[], idx=0, name='';
+  function probe(src){return new Promise(function(r){var i=new Image();i.onload=function(){r(src)};i.onerror=function(){r(null)};i.src=src;});}
+  document.querySelectorAll('.shot[data-key]').forEach(function(shot){
+    var k=shot.dataset.key, list=[];
+    for(var i=1;i<=MAX;i++) list.push(probe('images/'+k+'-'+i+'.png'));
+    Promise.all(list).then(function(res){
+      var imgs=res.filter(Boolean); if(!imgs.length) return;
+      var im=document.createElement('img'); im.src=imgs[0]; im.alt=shot.dataset.name+' screenshot'; shot.appendChild(im);
+      shot.classList.add('has'); shot.tabIndex=0; shot.setAttribute('role','button'); shot.setAttribute('aria-label','View '+shot.dataset.name+' screenshots');
+      if(imgs.length>1){var c=document.createElement('span');c.className='count';c.textContent='1 / '+imgs.length+' · view all';shot.appendChild(c);}
+      function open(){cur=imgs;idx=0;name=shot.dataset.name;show();lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.x').focus();}
+      shot.addEventListener('click',open);
+      shot.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+    });
+  });
+  function show(){lbImg.src=cur[idx];lbImg.alt=name+' screenshot '+(idx+1);cap.innerHTML='<b>'+name+'</b>'+(idx+1)+' / '+cur.length;
+    dots.innerHTML=cur.map(function(_,i){return '<i class="'+(i===idx?'on':'')+'"></i>'}).join('');
+    var multi=cur.length>1;lb.querySelector('.prev').style.display=multi?'':'none';lb.querySelector('.next').style.display=multi?'':'none';}
+  function step(d){idx=(idx+d+cur.length)%cur.length;show();}
+  function close(){lb.classList.remove('open');document.body.style.overflow='';}
+  lb.querySelector('.x').onclick=close; lb.querySelector('.prev').onclick=function(){step(-1)}; lb.querySelector('.next').onclick=function(){step(1)};
+  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);});
+  var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)step(dx<0?1:-1);sx=null;});
+})();
+</script>
 </body>
 </html>
