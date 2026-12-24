@@ -479,7 +479,7 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 .ax-gap{width:100%;max-width:860px;border-collapse:collapse;font-size:15px;line-height:1.6}
 .ax-gap th{text-align:left;font-weight:600;color:var(--blue-t);padding:0 20px 12px 0}
 .ax-gap td{vertical-align:top;padding:16px 20px 16px 0;border-top:1px solid var(--edge);color:var(--body)}
-.ax-gap td:first-child{color:#fff;font-weight:500;width:34%}
+.ax-gap td:first-child{color:#fff;font-weight:500;width:34%}.ax-clean,.ax-clean td{max-width:none}.ax-clean td:first-child{width:44%}.ax-gap code{font:500 13px "JetBrains Mono",monospace;color:var(--blue-t);white-space:nowrap}
 #contact .links>a.i-in::before,#contact .links>a.i-in::after{--icon:var(--i-briefcase)}
 #contact .links>a.i-gh::before,#contact .links>a.i-gh::after{--icon:var(--i-github)}
 #contact .links>a.i-home::before,#contact .links>a.i-home::after{--icon:var(--i-layers)}
@@ -500,42 +500,57 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 <body id="top">
 <div class="deco" aria-hidden="true"><span class="orb" style="width:700px;height:700px;top:18%;left:-260px"></span><span class="orb b" style="width:800px;height:800px;top:42%;right:-320px"></span><span class="orb" style="width:640px;height:640px;top:70%;left:-200px"></span><span class="cube hide-sm" style="--s:46px;top:640px;right:2%;--t:30s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="cube soft hide-sm" style="--s:42px;top:560px;left:1.5%;--d:-3s;--t:40s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="tri hide-sm" style="--s:38px;top:300px;left:4.5%;--r:12deg;--d:-2s"><svg viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86"/></svg></span><span class="cube" style="--s:50px;top:24%;right:1.2%;--d:-5s;--t:36s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="tri" style="--s:44px;top:38%;left:1%;--r:-18deg;--d:-6s"><svg viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86"/></svg></span><span class="cube soft hide-sm" style="--s:36px;top:52%;right:2.5%;--d:-1s;--t:28s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="cube" style="--s:56px;top:66%;left:1.6%;--d:-4s;--t:44s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="tri hide-sm" style="--s:34px;top:80%;right:3%;--r:30deg;--d:-7s"><svg viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86"/></svg></span><span class="cube soft" style="--s:44px;top:90%;right:8%;--d:-2s;--t:32s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span></div>
 <div class="hero"><div class="wrap">
-<nav><a class="logo" href="./">Kevin Sorensen</a><div class="links"><a href="#work"><span>Work</span></a><a href="#plan"><span>Plan</span></a><a href="#gaps"><span>Gaps</span></a><a href="#links"><span>Links</span></a><a href="#contact"><span>Contact</span></a></div></nav>
+<nav><a class="logo" href="./">Kevin Sorensen</a><div class="links"><a href="#work"><span>Work</span></a><a href="#cleaning"><span>Data</span></a><a href="#plan"><span>Plan</span></a><a href="#gaps"><span>Gaps</span></a><a href="#links"><span>Links</span></a><a href="#contact"><span>Contact</span></a></div></nav>
 </div></div>
 <div class="wrap">
 <div class="more-top ax-top">
 <h1>Hi Ascend Skin, I already work with <em>ad and order data</em> every day</h1>
-<p class="lead">I'm the only engineer at an e-commerce company with 30 online stores. I built the system that collects its ad results, orders and payouts, then tells each store what to fix. I haven't run a prediction model on ads in production yet, so this page shows what I've built, how I'd start on yours, and where I'd still need to prove myself.</p>
+<p class="lead">I'm the only engineer at an e-commerce company with 30 online stores. I built the system that collects its ad results, orders and payouts, then tells each store what to fix. I've also trained language models for published research and taught machine learning at university. I haven't put a prediction model for ads into production yet, so this page also shows how I'd start on yours and where I'd still need to prove myself.</p>
 <div class="ctas"><a class="btn primary" href="mailto:kevinsorensen523@gmail.com?subject=Head%20of%20AI%20and%20Data%20at%20Ascend%20Skin">Email me</a><a class="btn ghost go" href="https://skyhaul.kevinsorensen523.my.id">Try Skyhaul, my live demo</a></div>
 </div>
 
 <section class="ax-sec" id="work">
 <h2>523Hub turns ad data into a daily to-do list</h2>
-<p class="sub">15 staff use it across 30 stores on Shopee, TikTok, Lazada and Blibli. Ad and product data comes in automatically from Shopee.</p>
+<p class="sub">15 staff use it across 30 stores on Shopee, TikTok, Lazada and Blibli. Ad and product data comes in automatically from Shopee every night, and 22 Shopee stores have up to 12 months of product history.</p>
 <p class="ax-note">The screens below are English versions made for this page, with demo data. The real app is in Indonesian. Click a screen to enlarge it.</p>
 <div class="ax-wide">
-<figure><a href="images/523hub-en-ads.webp"><img src="images/523hub-en-ads.webp" width="1440" height="900" alt="Daily ads screen with impressions, clicks, CTR, orders, conversion, spend, ad sales and ROAS for each ad" loading="lazy"></a><figcaption><b>Daily ads.</b> Impressions, clicks, CTR, conversion, spend and ROAS for every ad, with a suggested next step.</figcaption></figure>
+<figure><a href="images/523hub-en-ads.webp"><img src="images/523hub-en-ads.webp" width="1440" height="900" alt="Daily ads screen with cost, sales, ROAS, impressions, clicks, CTR, conversions and profit for each ad" loading="lazy"></a><figcaption><b>Daily ads.</b> The laptop bag has a ROAS of 6.5× and still loses money, because its margin is thin. That is why every ad is checked against its own break-even point.</figcaption></figure>
 </div>
 <div class="ax-pair">
-<figure><a href="images/523hub-en-products.webp"><img src="images/523hub-en-products.webp" width="1440" height="900" alt="Product performance screen from impressions to clicks, cart and orders" loading="lazy"></a><figcaption><b>Product performance.</b> Shows where buyers drop off. The desk lamp was seen more but clicked less, while the bottle was clicked but not bought.</figcaption></figure>
-<figure><a href="images/523hub-en-stores.webp"><img src="images/523hub-en-stores.webp" width="1440" height="900" alt="Sales trend by store with CTR, orders, conversion, sales and margin" loading="lazy"></a><figcaption><b>Sales trend by store.</b> CTR, conversion, sales and margin after ads, compared with the week before.</figcaption></figure>
+<figure><a href="images/523hub-en-products.webp"><img src="images/523hub-en-products.webp" width="1440" height="900" alt="Product performance screen from impressions to clicks, cart and orders" loading="lazy"></a><figcaption><b>Product performance.</b> Views, clicks, CTR, cart, orders and repeat orders. The real table has 35 metrics per product.</figcaption></figure>
+<figure><a href="images/523hub-en-stores.webp"><img src="images/523hub-en-stores.webp" width="1440" height="900" alt="Metrics by store with page views, cart rate, conversion, sales and products with low conversion" loading="lazy"></a><figcaption><b>Metrics by store.</b> Compares stores, then lists products with many views and few sales.</figcaption></figure>
 </div>
 <div class="ax-case" style="margin-top:44px">
-<figure><a href="images/523hub-en-tasks.webp"><img src="images/523hub-en-tasks.webp" width="1440" height="900" alt="Daily store tasks screen with ad and product actions" loading="lazy"></a><figcaption><b>Daily tasks.</b> Those numbers become a short list of actions each morning.</figcaption></figure>
+<figure><a href="images/523hub-en-tasks.webp"><img src="images/523hub-en-tasks.webp" width="1440" height="900" alt="Daily store tasks screen with ad and product actions" loading="lazy"></a><figcaption><b>Daily tasks.</b> Fixed rules turn those numbers into a short list of actions.</figcaption></figure>
 <ul class="ax-list">
-<li><b>It collects data by itself.</b> A scheduled Node.js and Playwright worker pulls ad performance, ad balance, product performance and reviews from Shopee.</li>
-<li><b>It cleans messy files.</b> Imports find the header row, read Indonesian dates and numbers, and reject a file uploaded to the wrong store.</li>
-<li><b>It looks at profit, not just sales.</b> Top products are tracked by what's left after ad spend.</li>
+<li><b>It collects data by itself.</b> A scheduled Node.js and Playwright worker pulls ad results, ad balance and product performance from Shopee.</li>
+<li><b>It judges ads on profit.</b> Product cost and real marketplace fees are taken off before an ad counts as good.</li>
+<li><b>It keeps track of what happened.</b> The team marks each suggestion as done, not done or postponed, and that history goes into the next AI summary.</li>
+<li><b>Staff can ask it questions.</b> An AI assistant powered by Claude reads the data through an MCP server and only sees what the person asking is allowed to see.</li>
 <li><b>It saves real time.</b> Daily data entry for the finance team went from 9 to 10 hours down to about 10 minutes.</li>
-<li><b>Staff can ask it questions.</b> An AI assistant reads the data through an MCP server and only sees what the person asking is allowed to see.</li>
 </ul>
 </div>
 </section>
 
+<section class="ax-sec" id="cleaning">
+<h2>Most of the work is cleaning the data</h2>
+<p class="sub">These are real problems from 523Hub, and how the code handles each one.</p>
+<table class="ax-gap ax-clean"><thead><tr><th>What arrives</th><th>What the system does</th></tr></thead><tbody>
+<tr><td>Numbers and dates in mixed formats, like <code>Rp 12.900</code>, <code>12,900.50</code> and <code>31 Okt 2026</code></td><td>One set of rules reads them all, so 12.900 becomes 12,900 and not 12.9.</td></tr>
+<tr><td>Files that don't say which store they belong to</td><td>Product IDs work as a fingerprint. If they match another store better, the import is refused.</td></tr>
+<tr><td>Reports that Shopee hasn't finished preparing</td><td>An empty file never replaces good data, and each day is downloaded again a few days later.</td></tr>
+<tr><td>The same sale listed twice, once for the product and once for each variant</td><td>Only the product row is counted, so sales aren't doubled.</td></tr>
+<tr><td>Column names that change without warning</td><td>Each metric has a list of known names, and unknown fee columns are kept and shown instead of dropped.</td></tr>
+<tr><td>Averages of percentages</td><td>CTR, conversion and ROAS are always worked out again from the totals, so a product with 10 views doesn't count as much as one with 10,000.</td></tr>
+<tr><td>Order numbers that change after shipping</td><td>Orders are matched by tracking number, which stays the same.</td></tr>
+</tbody></table>
+</section>
+
 <section class="ax-sec">
-<h2>Three more projects that fit this role</h2>
-<p class="sub">One is in Python with public code, one is machine learning, and one handles large order files.</p>
-<div class="mgrid">
+<h2>More work that fits this role</h2>
+<p class="sub">Machine learning in class and in research, plus two systems that turn raw data into rankings and profit.</p>
+<div class="mgrid n4">
+<article class="card mini" style="--c:#FF6FB5"><h3>Teaching machine learning</h3><p>I was a lab assistant for Machine Learning at my university for a year. I taught students to train, tune and test models, from SVM, decision trees, random forest and boosting to clustering and CNNs, with k-fold cross-validation to check the results.</p><div class="chips"><span class="chip">Python</span><span class="chip">Model tuning</span><span class="chip">K-fold</span><span class="chip">CNN</span></div></article>
 <article class="card mini" style="--c:#5AA2FF"><h3>Skyhaul</h3><p>Ranks truck routes by the weather at the hour the truck arrives. It uses fixed rules, not a trained model. The backend is Django with 299 tests, including a replay of a real wind storm.</p><div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">Redis</span></div><a class="repo" href="https://github.com/Kevinsorensen523/weather-aware-truck-routing">View code</a></article>
 <article class="card mini" style="--c:#A06BFF"><h3>BLOOM fine-tuning</h3><p>My thesis. I fine-tuned a language model on 30,000 sentences of mixed Indonesian and English to detect hate speech, and co-authored a conference paper on the topic.</p><div class="chips"><span class="chip">Python</span><span class="chip">Transformers</span></div><a class="repo" href="https://github.com/Kevinsorensen523/Skripsi-BLOOM-HS-V2">View code</a></article>
 <article class="card mini" style="--c:#6A4DFF"><h3>Rekona</h3><p>Matches millions of marketplace orders with the money that arrived, breaks down every fee, and shows real profit per product. Large files run in background jobs.</p><div class="chips"><span class="chip">SQL</span><span class="chip">MariaDB</span><span class="chip">Redis</span></div><a class="repo own" href="./#work">See it on my site</a></article>
@@ -547,7 +562,7 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 <p class="sub">This is a first draft based only on your job post. I'd expect your data to change it.</p>
 <ol class="ax-steps">
 <li><div><b>Put every ad in one table</b>One row per ad, with its script, video, launch date, daily spend, results, Shopify orders, subscriptions and the day it was cut.</div></li>
-<li><div><b>Agree on what "winning" means</b>High spend alone is a weak signal, because Meta and your team already push budget to ads that start well. I'd define a winner with your head of marketing, for example by new-customer profit at a minimum spend.</div></li>
+<li><div><b>Agree on what "winning" means</b>High spend alone is a weak signal, because Meta and your team already push budget to ads that start well. I also learned at work that a platform can credit ads with sales that would have happened anyway. I'd define a winner with your head of marketing, for example by new-customer profit at a minimum spend.</div></li>
 <li><div><b>Describe each video in data</b>Transcript, the hook in the first three seconds, offer, format, pacing and who is on screen. Vision and speech models can label these, and your strategists can check a sample.</div></li>
 <li><div><b>Beat a simple baseline first</b>Train on older ads and test on newer ones, brand by brand. If a model can't beat "copy last month's best hook", it isn't ready.</div></li>
 <li><div><b>Test it against your strategists</b>Before launch, the model and the strategists rank the same scripts without seeing each other's picks. Then the results decide.</div></li>
@@ -559,10 +574,10 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 <h2>Where I'd need to prove myself</h2>
 <p class="sub">You asked for shipped models at scale. Here's where I stand.</p>
 <table class="ax-gap"><thead><tr><th>You're looking for</th><th>Where I am today</th></tr></thead><tbody>
-<tr><td>Models in production that learn from results</td><td>Not yet. My model work so far is research, and 523Hub's ad tasks aren't a trained prediction model.</td></tr>
-<tr><td>Machine learning on video or images</td><td>Not yet. My experience is with text.</td></tr>
+<tr><td>Models in production that learn from results</td><td>Not yet. I have trained and tuned models in research and taught it in class, but 523Hub uses fixed rules and simple statistics.</td></tr>
+<tr><td>Machine learning on video or images</td><td>I taught CNNs in class, but my published work is on text. I haven't worked with video.</td></tr>
 <tr><td>Meta ads and Shopify</td><td>My ad data is mostly from Shopee. The ideas carry over, but I'd need to learn your platforms.</td></tr>
-<tr><td>Python and SQL</td><td>SQL every day. Python in Skyhaul and my thesis, while my main work is in Laravel and TypeScript.</td></tr>
+<tr><td>Python and SQL</td><td>SQL every day. Python in Skyhaul, my thesis and my machine learning classes, while my main work is in Laravel and TypeScript.</td></tr>
 </tbody></table>
 <p class="sub" style="margin-top:28px">Your paid test is a fair way to find out. If you'd rather hire someone more senior to lead the modelling, I could also build the data pipeline and tools around them.</p>
 </section>
