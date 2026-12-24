@@ -469,6 +469,7 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 .ax-case figure{margin:0}
 .ax-case img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--edge-2);box-shadow:0 24px 60px rgba(2,1,12,.55)}
 .ax-note{max-width:720px;margin:-14px 0 28px;font-size:14px;line-height:1.6;color:var(--muted)}.ax-wide figure{margin:0}.ax-wide img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--edge-2);box-shadow:0 24px 60px rgba(2,1,12,.55)}figcaption b{color:#fff;font-weight:600}.ax-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:44px}.ax-pair figure{margin:0}.ax-pair img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--edge-2)}.ax-wide figcaption,.ax-pair figcaption,.ax-case figcaption{margin-top:12px;font-size:13px;line-height:1.55;color:var(--muted)}
+.ax-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 56px}.ax-two h3{font-size:20px;color:#fff;margin:0 0 20px}.ax-more{margin:22px 0 0;font-size:15px}@media (max-width:860px){.ax-two{grid-template-columns:minmax(0,1fr)}}
 .ax-list{margin:0;padding:0;list-style:none;display:grid;gap:18px}
 .ax-list li{padding-left:18px;border-left:2px solid var(--neon);font-size:15.5px;line-height:1.65;color:var(--body)}
 .ax-list b,.ax-steps b{color:#fff;font-weight:600}
@@ -500,7 +501,7 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 <body id="top">
 <div class="deco" aria-hidden="true"><span class="orb" style="width:700px;height:700px;top:18%;left:-260px"></span><span class="orb b" style="width:800px;height:800px;top:42%;right:-320px"></span><span class="orb" style="width:640px;height:640px;top:70%;left:-200px"></span><span class="cube hide-sm" style="--s:46px;top:640px;right:2%;--t:30s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="cube soft hide-sm" style="--s:42px;top:560px;left:1.5%;--d:-3s;--t:40s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="tri hide-sm" style="--s:38px;top:300px;left:4.5%;--r:12deg;--d:-2s"><svg viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86"/></svg></span><span class="cube" style="--s:50px;top:24%;right:1.2%;--d:-5s;--t:36s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="tri" style="--s:44px;top:38%;left:1%;--r:-18deg;--d:-6s"><svg viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86"/></svg></span><span class="cube soft hide-sm" style="--s:36px;top:52%;right:2.5%;--d:-1s;--t:28s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="cube" style="--s:56px;top:66%;left:1.6%;--d:-4s;--t:44s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="tri hide-sm" style="--s:34px;top:80%;right:3%;--r:30deg;--d:-7s"><svg viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86"/></svg></span><span class="cube soft" style="--s:44px;top:90%;right:8%;--d:-2s;--t:32s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span></div>
 <div class="hero"><div class="wrap">
-<nav><a class="logo" href="./">Kevin Sorensen</a><div class="links"><a href="#work"><span>Work</span></a><a href="#models"><span>Models</span></a><a href="#cleaning"><span>Data</span></a><a href="#plan"><span>Plan</span></a><a href="#gaps"><span>Gaps</span></a><a href="#links"><span>Links</span></a><a href="#contact"><span>Contact</span></a></div></nav>
+<nav><a class="logo" href="./">Kevin Sorensen</a><div class="links"><a href="#work"><span>Work</span></a><a href="#models"><span>Models</span></a><a href="#cleaning"><span>Data</span></a><a href="#checks"><span>Testing</span></a><a href="#plan"><span>Plan</span></a><a href="#gaps"><span>Gaps</span></a><a href="#links"><span>Links</span></a><a href="#contact"><span>Contact</span></a></div></nav>
 </div></div>
 <div class="wrap">
 <div class="more-top ax-top">
@@ -554,6 +555,33 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 <tr><td>Averages of percentages</td><td>CTR, conversion and ROAS are always worked out again from the totals, so a product with 10 views doesn't count as much as one with 10,000.</td></tr>
 <tr><td>Order numbers that change after shipping</td><td>Orders are matched by tracking number, which stays the same.</td></tr>
 </tbody></table>
+</section>
+
+<section class="ax-sec" id="checks">
+<h2>How I check AI's work</h2>
+<p class="sub">AI can sound right and still be wrong. I use it every day, both inside 523Hub and to write code, so I built checks around it.</p>
+<div class="ax-two">
+<div>
+<h3>When AI gives advice</h3>
+<ul class="ax-list">
+<li><b>Code does the maths.</b> Totals, ROAS and profit are calculated first. Claude only explains them and suggests what to do.</li>
+<li><b>Bad answers are rejected.</b> Each daily summary has to follow a fixed format. If it doesn't, it's thrown away and tried again, up to three times.</li>
+<li><b>Made-up stores are removed.</b> A suggestion for a store that isn't in the data never reaches the team. A test covers this.</li>
+<li><b>AI can't change data.</b> Its database queries are read-only, and tests check that writing data or reading passwords is refused.</li>
+<li><b>People decide.</b> These checks lower the risk but don't remove it, so staff choose what to act on.</li>
+</ul>
+</div>
+<div>
+<h3>When AI helps me write code</h3>
+<ul class="ax-list">
+<li><b>I always write tests.</b> 523Hub has more than 460 automated tests, and Skyhaul has 299 for its backend.</li>
+<li><b>Tests run on every push.</b> GitHub Actions runs them for me on both projects, so a mistake shows up before users see it.</li>
+<li><b>Skyhaul only goes live if the tests pass.</b> At least 80% of the backend code has to be covered. After each release the site is checked, and it goes back to the last version if something fails.</li>
+<li><b>I review the code myself.</b> Passing tests aren't enough if I can't explain what the code does.</li>
+</ul>
+<p class="ax-more"><a href="https://github.com/Kevinsorensen523/weather-aware-truck-routing/actions">See Skyhaul's test runs on GitHub</a></p>
+</div>
+</div>
 </section>
 
 <section class="ax-sec">
