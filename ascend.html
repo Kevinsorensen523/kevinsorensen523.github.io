@@ -469,7 +469,7 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 .ax-case figure{margin:0}
 .ax-case img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--edge-2);box-shadow:0 24px 60px rgba(2,1,12,.55)}
 .ax-note{max-width:720px;margin:-14px 0 28px;font-size:14px;line-height:1.6;color:var(--muted)}.ax-wide figure{margin:0}.ax-wide img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--edge-2);box-shadow:0 24px 60px rgba(2,1,12,.55)}figcaption b{color:#fff;font-weight:600}.ax-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:44px}.ax-pair figure{margin:0}.ax-pair img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--edge-2)}.ax-wide figcaption,.ax-pair figcaption,.ax-case figcaption{margin-top:12px;font-size:13px;line-height:1.55;color:var(--muted)}
-.ax-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 56px}.ax-two h3{font-size:20px;color:#fff;margin:0 0 20px}.ax-more{margin:22px 0 0;font-size:15px}@media (max-width:860px){.ax-two{grid-template-columns:minmax(0,1fr)}}
+.ax-now{grid-column:1/-1}.ax-now p{max-width:900px}.ax-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 56px}.ax-two h3{font-size:20px;color:#fff;margin:0 0 20px}.ax-more{margin:22px 0 0;font-size:15px}@media (max-width:860px){.ax-two{grid-template-columns:minmax(0,1fr)}}
 .ax-list{margin:0;padding:0;list-style:none;display:grid;gap:18px}
 .ax-list li{padding-left:18px;border-left:2px solid var(--neon);font-size:15.5px;line-height:1.65;color:var(--body)}
 .ax-list b,.ax-steps b{color:#fff;font-weight:600}
@@ -536,8 +536,9 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 
 <section class="ax-sec" id="models">
 <h2>Models I've trained and tuned</h2>
-<p class="sub">This is where my machine learning experience comes from. The models are separate from 523Hub.</p>
+<p class="sub">My research and teaching, and the model I'm building now on 523Hub's ad data.</p>
 <div class="mgrid n4">
+<article class="card mini ax-now" style="--c:#5AA2FF"><div class="meta"><span class="pill">In progress, December 2026</span></div><h3>Predicting which ads will lose money</h3><p>The goal is to warn a store before an ad loses money in the next 7 days, after product cost and fees. The dataset is ready. Next I'm training a LightGBM model and comparing it with 523Hub's current rules and a simple logistic regression. It will be tested only on newer ads that it hasn't seen, and I'll share the result even if the rules win.</p><div class="chips"><span class="chip">Python</span><span class="chip">LightGBM</span><span class="chip">Logistic regression</span><span class="chip">Time-based testing</span></div></article>
 <article class="card mini" style="--c:#A06BFF"><h3>Fine-tuning BLOOM</h3><p>For my thesis I fine-tuned BLOOM-560m on 30,000 sentences of mixed Indonesian and English to detect hate speech. I split the data 70/20/10, searched five learning rates and two batch sizes, used early stopping, and kept the model with the lowest validation loss. I also co-authored a paper comparing BLOOM with XLM-RoBERTa.</p><div class="chips"><span class="chip">Python</span><span class="chip">Transformers</span><span class="chip">Hyperparameter search</span></div><a class="repo" href="https://github.com/Kevinsorensen523/Skripsi-BLOOM-HS-V2">View code</a></article>
 <article class="card mini" style="--c:#FF6FB5"><h3>Teaching machine learning</h3><p>As a lab assistant at my university, I taught students to train, tune and test models themselves. We covered SVM, decision trees, random forest, boosting, clustering and CNNs, and used k-fold cross-validation to check that results hold up.</p><div class="chips"><span class="chip">Random forest</span><span class="chip">Boosting</span><span class="chip">CNN</span><span class="chip">K-fold</span></div></article>
 </div>
@@ -620,7 +621,7 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 <h2>Where I'd need to prove myself</h2>
 <p class="sub">You asked for shipped models at scale. Here's where I stand.</p>
 <table class="ax-gap"><thead><tr><th>You're looking for</th><th>Where I am today</th></tr></thead><tbody>
-<tr><td>Models in production that learn from results</td><td>523Hub already combines fixed rules, statistics and generative AI in daily use. The models I've trained and tuned so far were for research and teaching, so a prediction model in production would be my next step.</td></tr>
+<tr><td>Models in production that learn from results</td><td>523Hub already combines fixed rules, statistics and generative AI in daily use. The models I've trained and tuned so far were for research and teaching, and I'm building the first one on 523Hub's ad data now. It isn't in production yet.</td></tr>
 <tr><td>Machine learning on video or images</td><td>I've taught CNNs and worked with video, but haven't published any of it. My published work is on text.</td></tr>
 <tr><td>Meta ads and Shopify</td><td>My ad data is mostly from Shopee. The ideas carry over, but I'd need to learn your platforms.</td></tr>
 <tr><td>Python and SQL</td><td>SQL every day. Python in Skyhaul, my thesis and my machine learning classes, while my main work is in Laravel and TypeScript.</td></tr>
