@@ -500,7 +500,7 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 <body id="top">
 <div class="deco" aria-hidden="true"><span class="orb" style="width:700px;height:700px;top:18%;left:-260px"></span><span class="orb b" style="width:800px;height:800px;top:42%;right:-320px"></span><span class="orb" style="width:640px;height:640px;top:70%;left:-200px"></span><span class="cube hide-sm" style="--s:46px;top:640px;right:2%;--t:30s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="cube soft hide-sm" style="--s:42px;top:560px;left:1.5%;--d:-3s;--t:40s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="tri hide-sm" style="--s:38px;top:300px;left:4.5%;--r:12deg;--d:-2s"><svg viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86"/></svg></span><span class="cube" style="--s:50px;top:24%;right:1.2%;--d:-5s;--t:36s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="tri" style="--s:44px;top:38%;left:1%;--r:-18deg;--d:-6s"><svg viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86"/></svg></span><span class="cube soft hide-sm" style="--s:36px;top:52%;right:2.5%;--d:-1s;--t:28s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="cube" style="--s:56px;top:66%;left:1.6%;--d:-4s;--t:44s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="tri hide-sm" style="--s:34px;top:80%;right:3%;--r:30deg;--d:-7s"><svg viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86"/></svg></span><span class="cube soft" style="--s:44px;top:90%;right:8%;--d:-2s;--t:32s"><span class="c"><i></i><i></i><i></i><i></i><i></i><i></i></span></span></div>
 <div class="hero"><div class="wrap">
-<nav><a class="logo" href="./">Kevin Sorensen</a><div class="links"><a href="#work"><span>Work</span></a><a href="#cleaning"><span>Data</span></a><a href="#plan"><span>Plan</span></a><a href="#gaps"><span>Gaps</span></a><a href="#links"><span>Links</span></a><a href="#contact"><span>Contact</span></a></div></nav>
+<nav><a class="logo" href="./">Kevin Sorensen</a><div class="links"><a href="#work"><span>Work</span></a><a href="#models"><span>Models</span></a><a href="#cleaning"><span>Data</span></a><a href="#plan"><span>Plan</span></a><a href="#gaps"><span>Gaps</span></a><a href="#links"><span>Links</span></a><a href="#contact"><span>Contact</span></a></div></nav>
 </div></div>
 <div class="wrap">
 <div class="more-top ax-top">
@@ -533,6 +533,15 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 </div>
 </section>
 
+<section class="ax-sec" id="models">
+<h2>Models I've trained and tuned</h2>
+<p class="sub">This is where my machine learning experience comes from. The models are separate from 523Hub.</p>
+<div class="mgrid n4">
+<article class="card mini" style="--c:#A06BFF"><h3>Fine-tuning BLOOM</h3><p>For my thesis I fine-tuned BLOOM-560m on 30,000 sentences of mixed Indonesian and English to detect hate speech. I split the data 70/20/10, searched five learning rates and two batch sizes, used early stopping, and kept the model with the lowest validation loss. I also co-authored a paper comparing BLOOM with XLM-RoBERTa.</p><div class="chips"><span class="chip">Python</span><span class="chip">Transformers</span><span class="chip">Hyperparameter search</span></div><a class="repo" href="https://github.com/Kevinsorensen523/Skripsi-BLOOM-HS-V2">View code</a></article>
+<article class="card mini" style="--c:#FF6FB5"><h3>Teaching machine learning</h3><p>As a lab assistant at my university, I taught students to train, tune and test models themselves. We covered SVM, decision trees, random forest, boosting, clustering and CNNs, and used k-fold cross-validation to check that results hold up.</p><div class="chips"><span class="chip">Random forest</span><span class="chip">Boosting</span><span class="chip">CNN</span><span class="chip">K-fold</span></div></article>
+</div>
+</section>
+
 <section class="ax-sec" id="cleaning">
 <h2>Most of the work is cleaning the data</h2>
 <p class="sub">These are real problems from 523Hub, and how the code handles each one.</p>
@@ -549,11 +558,9 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 
 <section class="ax-sec">
 <h2>More work that fits this role</h2>
-<p class="sub">Machine learning in class and in research, plus two systems that turn raw data into rankings and profit.</p>
+<p class="sub">Two systems that turn raw data into rankings and profit.</p>
 <div class="mgrid n4">
-<article class="card mini" style="--c:#FF6FB5"><h3>Teaching machine learning</h3><p>I was a lab assistant for Machine Learning at my university for a year. I taught students to train, tune and test models, from SVM, decision trees, random forest and boosting to clustering and CNNs, with k-fold cross-validation to check the results.</p><div class="chips"><span class="chip">Python</span><span class="chip">Model tuning</span><span class="chip">K-fold</span><span class="chip">CNN</span></div></article>
-<article class="card mini" style="--c:#5AA2FF"><h3>Skyhaul</h3><p>Ranks truck routes by the weather at the hour the truck arrives. It uses fixed rules, not a trained model. The backend is Django with 299 tests, including a replay of a real wind storm.</p><div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">Redis</span></div><a class="repo" href="https://github.com/Kevinsorensen523/weather-aware-truck-routing">View code</a></article>
-<article class="card mini" style="--c:#A06BFF"><h3>BLOOM fine-tuning</h3><p>My thesis. I fine-tuned a language model on 30,000 sentences of mixed Indonesian and English to detect hate speech, and co-authored a conference paper on the topic.</p><div class="chips"><span class="chip">Python</span><span class="chip">Transformers</span></div><a class="repo" href="https://github.com/Kevinsorensen523/Skripsi-BLOOM-HS-V2">View code</a></article>
+<article class="card mini" style="--c:#5AA2FF"><h3>Skyhaul</h3><p>Built with Django and React. The Python backend collects forecasts, works out when the truck reaches each point, and ranks the routes by risk with a set of rules. It has 299 backend tests, including a replay of a real wind storm.</p><div class="chips"><span class="chip">Django</span><span class="chip">Django REST Framework</span><span class="chip">Python</span><span class="chip">React</span></div><a class="repo" href="https://github.com/Kevinsorensen523/weather-aware-truck-routing">View code</a></article>
 <article class="card mini" style="--c:#6A4DFF"><h3>Rekona</h3><p>Matches millions of marketplace orders with the money that arrived, breaks down every fee, and shows real profit per product. Large files run in background jobs.</p><div class="chips"><span class="chip">SQL</span><span class="chip">MariaDB</span><span class="chip">Redis</span></div><a class="repo own" href="./#work">See it on my site</a></article>
 </div>
 </section>
@@ -575,8 +582,8 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 <h2>Where I'd need to prove myself</h2>
 <p class="sub">You asked for shipped models at scale. Here's where I stand.</p>
 <table class="ax-gap"><thead><tr><th>You're looking for</th><th>Where I am today</th></tr></thead><tbody>
-<tr><td>Models in production that learn from results</td><td>523Hub already combines fixed rules, statistics and generative AI in daily use. It doesn't have a trained prediction model yet. The models I've trained and tuned were for research and teaching.</td></tr>
-<tr><td>Machine learning on video or images</td><td>I taught CNNs in class, but my published work is on text. I haven't worked with video.</td></tr>
+<tr><td>Models in production that learn from results</td><td>523Hub already combines fixed rules, statistics and generative AI in daily use. The models I've trained and tuned so far were for research and teaching, so a prediction model in production would be my next step.</td></tr>
+<tr><td>Machine learning on video or images</td><td>I've taught CNNs and worked with video, but haven't published any of it. My published work is on text.</td></tr>
 <tr><td>Meta ads and Shopify</td><td>My ad data is mostly from Shopee. The ideas carry over, but I'd need to learn your platforms.</td></tr>
 <tr><td>Python and SQL</td><td>SQL every day. Python in Skyhaul, my thesis and my machine learning classes, while my main work is in Laravel and TypeScript.</td></tr>
 </tbody></table>
