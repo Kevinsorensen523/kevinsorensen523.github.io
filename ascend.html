@@ -468,7 +468,7 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 .ax-case{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center}
 .ax-case figure{margin:0}
 .ax-case img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--edge-2);box-shadow:0 24px 60px rgba(2,1,12,.55)}
-.ax-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:44px}.ax-pair figure{margin:0}.ax-pair img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--edge-2)}.ax-pair figcaption,.ax-case figcaption{margin-top:12px;font-size:13px;line-height:1.55;color:var(--muted)}
+.ax-note{max-width:720px;margin:-14px 0 28px;font-size:14px;line-height:1.6;color:var(--muted)}.ax-wide figure{margin:0}.ax-wide img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--edge-2);box-shadow:0 24px 60px rgba(2,1,12,.55)}figcaption b{color:#fff;font-weight:600}.ax-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:44px}.ax-pair figure{margin:0}.ax-pair img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--edge-2)}.ax-wide figcaption,.ax-pair figcaption,.ax-case figcaption{margin-top:12px;font-size:13px;line-height:1.55;color:var(--muted)}
 .ax-list{margin:0;padding:0;list-style:none;display:grid;gap:18px}
 .ax-list li{padding-left:18px;border-left:2px solid var(--neon);font-size:15.5px;line-height:1.65;color:var(--body)}
 .ax-list b,.ax-steps b{color:#fff;font-weight:600}
@@ -511,9 +511,17 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 
 <section class="ax-sec" id="work">
 <h2>523Hub turns ad data into a daily to-do list</h2>
-<p class="sub">15 staff use it across 30 stores on Shopee, TikTok, Lazada and Blibli. Ad data comes mainly from Shopee.</p>
-<div class="ax-case">
-<figure><img src="images/523hub-demo-6.webp" alt="523Hub daily task screen listing ad and product actions for each store" loading="lazy"><figcaption>All 523Hub screens here use demo data. The app is in Indonesian. The lamp near the bottom got 22% more views but 15% fewer clicks, so the task is to check its main photo.</figcaption></figure>
+<p class="sub">15 staff use it across 30 stores on Shopee, TikTok, Lazada and Blibli. Ad and product data comes in automatically from Shopee.</p>
+<p class="ax-note">The screens below are English versions made for this page, with demo data. The real app is in Indonesian. Click a screen to enlarge it.</p>
+<div class="ax-wide">
+<figure><a href="images/523hub-en-ads.webp"><img src="images/523hub-en-ads.webp" width="1440" height="900" alt="Daily ads screen with impressions, clicks, CTR, orders, conversion, spend, ad sales and ROAS for each ad" loading="lazy"></a><figcaption><b>Daily ads.</b> Impressions, clicks, CTR, conversion, spend and ROAS for every ad, with a suggested next step.</figcaption></figure>
+</div>
+<div class="ax-pair">
+<figure><a href="images/523hub-en-products.webp"><img src="images/523hub-en-products.webp" width="1440" height="900" alt="Product performance screen from impressions to clicks, cart and orders" loading="lazy"></a><figcaption><b>Product performance.</b> Shows where buyers drop off. The desk lamp was seen more but clicked less, while the bottle was clicked but not bought.</figcaption></figure>
+<figure><a href="images/523hub-en-stores.webp"><img src="images/523hub-en-stores.webp" width="1440" height="900" alt="Sales trend by store with CTR, orders, conversion, sales and margin" loading="lazy"></a><figcaption><b>Sales trend by store.</b> CTR, conversion, sales and margin after ads, compared with the week before.</figcaption></figure>
+</div>
+<div class="ax-case" style="margin-top:44px">
+<figure><a href="images/523hub-en-tasks.webp"><img src="images/523hub-en-tasks.webp" width="1440" height="900" alt="Daily store tasks screen with ad and product actions" loading="lazy"></a><figcaption><b>Daily tasks.</b> Those numbers become a short list of actions each morning.</figcaption></figure>
 <ul class="ax-list">
 <li><b>It collects data by itself.</b> A scheduled Node.js and Playwright worker pulls ad performance, ad balance, product performance and reviews from Shopee.</li>
 <li><b>It cleans messy files.</b> Imports find the header row, read Indonesian dates and numbers, and reject a file uploaded to the wrong store.</li>
@@ -521,10 +529,6 @@ html{scrollbar-color:#2A2A7A var(--bg0)}
 <li><b>It saves real time.</b> Daily data entry for the finance team went from 9 to 10 hours down to about 10 minutes.</li>
 <li><b>Staff can ask it questions.</b> An AI assistant reads the data through an MCP server and only sees what the person asking is allowed to see.</li>
 </ul>
-</div>
-<div class="ax-pair">
-<figure><a href="images/523hub-demo-1.webp"><img src="images/523hub-demo-1.webp" alt="523Hub morning report with ad return, ad cost share and AI advice for one store" loading="lazy"></a><figcaption>The morning report shows ad return (ROAS), ad cost as a share of sales, and what to do first. Demo data.</figcaption></figure>
-<figure><a href="images/523hub-demo-5.webp"><img src="images/523hub-demo-5.webp" alt="523Hub top product watch list with status, sales and margin" loading="lazy"></a><figcaption>The top product list flags items that are slowing down or losing margin. Demo data.</figcaption></figure>
 </div>
 </section>
 
