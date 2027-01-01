@@ -173,660 +173,6 @@ endobj
 endobj
 15 0 obj
 <<
-/Length 13633
->>
-stream
-q
-1 0 0 1 0 19 cm
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 54.2 778.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.2 Tm /F2 24.8 Tf 27 TL (Kevin Sorensen) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 763.8898 cm
-q
-.35686 .24707 .87843 rg
-BT 1 0 0 1 0 3 Tm /F1 12 Tf 15 TL (Full Stack Engineer \(Laravel, TypeScript, AI Agents, Browser Automation\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 761.8898 cm
-Q
-q
-1 0 0 1 54.2 750.1898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL (Tangerang, Indonesia \(UTC+7\), remote, 8 AM \226 1 AM UTC+7: full European workday, US Eastern until 1 PM) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 738.4898 cm
-q
-.356863 .247059 .878431 RG
-n 0 .45 m 136.86 .45 l S
-n 240.74 .45 m 390.8 .45 l S
-BT 1 0 0 1 0 1.7 Tm 11.7 TL /F1 10 Tf .356863 .247059 .878431 rg (kevinsorensen523@gmail.com) Tj 0 0 0 rg ( | +62 823-6252-3523 | ) Tj .356863 .247059 .878431 rg (linkedin.com/in/kevinsorensen523) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 726.7898 cm
-q
-.356863 .247059 .878431 RG
-n 0 .45 m 107.82 .45 l S
-n 115.98 .45 m 248.82 .45 l S
-BT 1 0 0 1 0 1.7 Tm 11.7 TL /F1 10 Tf .356863 .247059 .878431 rg (kevinsorensen523.my.id) Tj 0 0 0 rg ( | ) Tj .356863 .247059 .878431 rg (github.com/kevinsorensen523) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 720.7898 cm
-Q
-q
-1 0 0 1 54.2 706.7898 cm
-q
-.35686 .24707 .87843 rg
-BT 1 0 0 1 0 2 Tm /F2 12 Tf 14 TL (Summary) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 705.2898 cm
-Q
-q
-1 0 0 1 54.2 704.8898 cm
-.71059 .66118 .9453 RG
-.4 w
-n 0 0 m 498.8756 0 l S
-Q
-q
-1 0 0 1 54.2 701.8898 cm
-Q
-q
-1 0 0 1 54.2 655.0898 cm
-q
-BT 1 0 0 1 0 36.8 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Full stack engineer who has shipped an ) Tj /F2 10 Tf (AI agent to real users) Tj /F1 10 Tf (. At my company, Claude Code runs) Tj T* (unattended on our server, answering staff questions from company data through an MCP server I built. I also) Tj T* (build browser automation, from a scheduled Playwright worker to a scraper running on residential proxies.) Tj T* (Four of my systems are running today, including ) Tj /F2 10 Tf (a live SaaS) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (a university portal with 1,000+ users) Tj /F1 10 Tf (.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 649.0898 cm
-Q
-q
-1 0 0 1 54.2 635.0898 cm
-q
-.35686 .24707 .87843 rg
-BT 1 0 0 1 0 2 Tm /F2 12 Tf 14 TL (Skills) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 633.5898 cm
-Q
-q
-1 0 0 1 54.2 633.1898 cm
-.71059 .66118 .9453 RG
-.4 w
-n 0 0 m 498.8756 0 l S
-Q
-q
-1 0 0 1 54.2 630.1898 cm
-Q
-q
-1 0 0 1 54.2 605.5898 cm
-q
-BT 1 0 0 1 0 13.4 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (AI and ML:) Tj /F1 10 Tf ( AI agents \(Claude Code, MCP servers\), LLM integration, browser automation \(Playwright,) Tj T* (residential proxies\), language model fine-tuning and evaluation \(BLOOM\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 592.6898 cm
-q
-BT 1 0 0 1 0 1.7 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (Frontend:) Tj /F1 10 Tf ( React, TypeScript, JavaScript, Inertia.js, Vue.js, Tailwind CSS, React Native, Ionic) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 579.7898 cm
-q
-BT 1 0 0 1 0 1.7 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (Backend:) Tj /F1 10 Tf ( Node.js \(Express\), PHP, Laravel, Python \(FastAPI, Flask, Django\), REST APIs, queue workers) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 566.8898 cm
-q
-BT 1 0 0 1 0 1.7 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (Data:) Tj /F1 10 Tf ( MySQL, MariaDB, PostgreSQL, Redis, Excel, Tableau, Power BI) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 553.9898 cm
-q
-BT 1 0 0 1 0 1.7 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (Tools and infra:) Tj /F1 10 Tf ( Git, PHPUnit, GitHub Actions CI/CD, Docker, Tencent Cloud, Linux VPS, Nginx, Supervisor) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 547.9898 cm
-Q
-q
-1 0 0 1 54.2 533.9898 cm
-q
-.35686 .24707 .87843 rg
-BT 1 0 0 1 0 2 Tm /F2 12 Tf 14 TL (Experience) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 532.4898 cm
-Q
-q
-1 0 0 1 54.2 532.0898 cm
-.71059 .66118 .9453 RG
-.4 w
-n 0 0 m 498.8756 0 l S
-Q
-q
-1 0 0 1 54.2 529.0898 cm
-Q
-q
-1 0 0 1 54.2 525.5898 cm
-Q
-q
-1 0 0 1 48.2 513.8898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (Software Engineer & Data Specialist) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 91.82019 0 Td (2022 \226 Present) Tj T* -91.82019 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.2 502.1898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (NowMe Indonesia \(B2B e-commerce\), full-time, sole engineer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 62.36019 0 Td (Tangerang, Indonesia) Tj T* -62.36019 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 54.2 501.6898 cm
-Q
-q
-1 0 0 1 54.2 477.0898 cm
-q
-BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Cut the finance team\222s daily data entry from ) Tj /F2 10 Tf (9\22610 hours to about 10 minutes) Tj /F1 10 Tf ( by building 523Hub, a) Tj T* (Laravel and React platform for sales, returns and payouts across Shopee, TikTok, Lazada and Blibli.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 440.7898 cm
-q
-BT 1 0 0 1 2 25.1 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-BT 1 0 0 1 11 25.1 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built an ) Tj /F2 10 Tf (unattended Claude Code agent) Tj /F1 10 Tf ( for 523Hub that takes staff questions from a queue, reads) Tj T* (company data through my MCP server, and answers in the React app, with a short-lived token per job that) Tj T* (carries only that user\222s permissions. It also writes a morning report for each store.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 416.1898 cm
-q
-BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built a scheduled ) Tj /F2 10 Tf (Node.js and Playwright worker) Tj /F1 10 Tf ( that collects daily Shopee ad results \(views, CTR,) Tj T* (conversion, spend\) to show profit per ad.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 391.5898 cm
-q
-BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Protected financial data with duplicate detection, import validation, safe rollbacks, role-based access,) Tj T* (automated backups and ) Tj /F2 10 Tf (460+ automated tests) Tj /F1 10 Tf ( that run in GitHub Actions.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 388.0898 cm
-Q
-q
-1 0 0 1 48.2 376.3898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (Product Engineer \(Side Projects\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 91.82019 0 Td (2025 \226 Present) Tj T* -91.82019 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.2 364.6898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (ReportPro.id, Rekona.id and Skyhaul, outside working hours) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 124.6302 0 Td (Remote) Tj T* -124.6302 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 54.2 364.1898 cm
-Q
-q
-1 0 0 1 54.2 339.5898 cm
-q
-BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built and run ) Tj /F2 10 Tf .356863 .247059 .878431 rg (ReportPro.id) Tj /F1 10 Tf 0 0 0 rg (, a live commission and tax SaaS for property agencies, using Laravel, MySQL,) Tj T* (Inertia, React and TypeScript with a separate database for each tenant, covered by ) Tj /F2 10 Tf (350+ automated tests) Tj /F1 10 Tf (.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 314.9898 cm
-q
-BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built ) Tj /F2 10 Tf (Rekona.id) Tj /F1 10 Tf (, which matches ) Tj /F2 10 Tf (millions of marketplace records) Tj /F1 10 Tf ( using Laravel, MariaDB and Redis) Tj T* (queues to find missing payouts and show real profit per product.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 302.0898 cm
-q
-BT 1 0 0 1 2 1.7 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-BT 1 0 0 1 11 1.7 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built ) Tj /F2 10 Tf .356863 .247059 .878431 rg (Skyhaul) Tj /F1 10 Tf 0 0 0 rg (, a live weather-aware truck route planner in Django and React with 299 backend tests.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 298.5898 cm
-Q
-q
-1 0 0 1 48.2 286.8898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (AI and Automation Projects) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 11.7 cm
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.2 275.1898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (Freelance and personal work) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 124.6302 0 Td (Remote) Tj T* -124.6302 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 54.2 274.6898 cm
-Q
-q
-1 0 0 1 54.2 250.0898 cm
-q
-BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built ) Tj /F2 10 Tf (Dyroth) Tj /F1 10 Tf (, a WhatsApp bot that uses AI to read invoice photos and PDFs, checks that the totals add up,) Tj T* (skips duplicates and saves each group\222s records to its own Google Sheet.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 225.4898 cm
-q
-BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built a ) Tj /F2 10 Tf (GrabFood scraper) Tj /F1 10 Tf ( that collected the menu, prices and promo prices of every outlet of a multi-outlet) Tj T* (merchant, and moved it to ) Tj /F2 10 Tf (residential proxies) Tj /F1 10 Tf ( after a single IP kept getting blocked.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 221.9898 cm
-Q
-q
-1 0 0 1 48.2 210.2898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (Lead Full Stack Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 64.57019 0 Td (Jan 2025 \226 Sep 2025) Tj T* -64.57019 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.2 198.5898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (Faculty of Engineering and Informatics, Universitas Multimedia Nusantara) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 72.95019 0 Td (Tangerang \(Hybrid\)) Tj T* -72.95019 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 54.2 198.0898 cm
-Q
-q
-1 0 0 1 54.2 173.4898 cm
-q
-BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-.356863 .247059 .878431 RG
-n 140.49 12.15 m 197.18 12.15 l S
-BT 1 0 0 1 11 13.4 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (Led a team of three) Tj /F1 10 Tf ( to build ) Tj .356863 .247059 .878431 rg (inf.umn.ac.id) Tj 0 0 0 rg (, a Laravel portal used by ) Tj /F2 10 Tf (1,000+ students and lecturers) Tj /F1 10 Tf (, with) Tj T* (campus single sign-on and a CMS for staff, then handed it over to the university\222s IT team.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 169.9898 cm
-Q
-q
-1 0 0 1 48.2 158.2898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (Laboratory Teaching Assistant) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 62.90019 0 Td (Aug 2024 \226 Aug 2025) Tj T* -62.90019 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.2 146.5898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (Universitas Multimedia Nusantara) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 62.36019 0 Td (Tangerang, Indonesia) Tj T* -62.36019 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 54.2 146.0898 cm
-Q
-q
-1 0 0 1 54.2 121.4898 cm
-q
-BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 13.4 Tm /F1 10 Tf 11.7 TL (Taught Database Systems \(MySQL\), Machine Learning \(SVM and boosting to CNNs, k-fold validation\) and) Tj T* (Cross-Platform Development.) Tj T* ET
-Q
-Q
-1 0 0 1 0 -11.7 cm
-q
-1 0 0 1 54.2 127.1898 cm
-Q
-q
-1 0 0 1 54.2 113.1898 cm
-q
-.35686 .24707 .87843 rg
-BT 1 0 0 1 0 2 Tm /F2 12 Tf 14 TL (Research) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 111.6898 cm
-Q
-q
-1 0 0 1 54.2 111.2898 cm
-.71059 .66118 .9453 RG
-.4 w
-n 0 0 m 498.8756 0 l S
-Q
-q
-1 0 0 1 54.2 108.2898 cm
-Q
-q
-1 0 0 1 54.2 83.68976 cm
-q
-BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-.356863 .247059 .878431 RG
-n 11 12.15 m 480.11 12.15 l S
-n 11 .45 m 35.45 .45 l S
-BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf .356863 .247059 .878431 rg (Leveraging the BLOOM Model for Enhanced Detection of Hate Speech in Indonesian-English Code-Mixed) Tj T* (Texts) Tj 0 0 0 rg ( \(conference paper, first author, ICBDA 2026, IEEE\)) Tj T* ET
-Q
-Q
-Q
-q
-1 0 0 1 0 -17.3 cm
-q
-1 0 0 1 54.2 83.68976 cm
-q
-BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
-.356863 .247059 .878431 RG
-n 11 12.15 m 448.43 12.15 l S
-n 11 .45 m 114.91 .45 l S
-BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf .356863 .247059 .878431 rg (Enhancing Hate Speech Detection in Mixed-Language Texts: A Comparative Study of BLOOM and) Tj T* (XLM-RoBERTa Models) Tj 0 0 0 rg ( \(conference paper, co-author, ICCAE 2025, IEEE\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 77.68976 cm
-Q
-q
-1 0 0 1 54.2 63.68976 cm
-q
-.35686 .24707 .87843 rg
-BT 1 0 0 1 0 2 Tm /F2 12 Tf 14 TL (Education) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.2 62.18976 cm
-Q
-q
-1 0 0 1 54.2 61.78976 cm
-.71059 .66118 .9453 RG
-.4 w
-n 0 0 m 498.8756 0 l S
-Q
-q
-1 0 0 1 54.2 58.78976 cm
-Q
-q
-1 0 0 1 48.2 47.08976 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (B.Sc. in Computer Science, GPA 3.55/4.00) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 83.47019 0 Td (Aug 2021 \226 2025) Tj T* -83.47019 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.2 35.38976 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (Universitas Multimedia Nusantara) Tj T* ET
-Q
-Q
-q
-1 0 0 1 339.2354 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 62.36019 0 Td (Tangerang, Indonesia) Tj T* -62.36019 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
- 
-Q
-
-endstream
-endobj
-16 0 obj
-<<
-/F1 17 0 R
-/F2 18 0 R
-/F3 19 0 R
->>
-endobj
-17 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
-18 0 obj
-<<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
->>
-endobj
-19 0 obj
-<<
-/BaseFont /Helvetica-Oblique
-/Encoding /WinAnsiEncoding
-/Name /F3
-/Subtype /Type1
-/Type /Font
->>
-endobj
-20 0 obj
-<<
-/Author (Kevin Sorensen)
-/CreationDate (D\07220261228030222\05300\04700\047)
-/Creator (\050unspecified\051)
-/Keywords ()
-/ModDate (D\07220261228030222\05300\04700\047)
-/Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (\050unspecified\051)
-/Title (Kevin Sorensen \055 Full Stack Engineer)
-/Trapped /False
->>
-endobj
-21 0 obj
-<<
 /Length 13660
 >>
 stream
@@ -1432,6 +778,660 @@ Q
 
 endstream
 endobj
+16 0 obj
+<<
+/F1 17 0 R
+/F2 18 0 R
+/F3 19 0 R
+>>
+endobj
+17 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/Author (Kevin Sorensen)
+/CreationDate (D\07220261228030222\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261228030222\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Kevin Sorensen \055 Full Stack Engineer)
+/Trapped /False
+>>
+endobj
+21 0 obj
+<<
+/Length 13715
+>>
+stream
+q
+1 0 0 1 0 19 cm
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 54.2 778.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.2 Tm /F2 24.8 Tf 27 TL (Kevin Sorensen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 763.8898 cm
+q
+.35686 .24707 .87843 rg
+BT 1 0 0 1 0 3 Tm /F1 12 Tf 15 TL (Full Stack Engineer \(Laravel, TypeScript, AI Agents, Browser Automation\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 761.8898 cm
+Q
+q
+1 0 0 1 54.2 750.1898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL (Tangerang, Indonesia \(UTC+7\), remote, 8 AM \226 1 AM UTC+7: full European workday, US Eastern until 1 PM) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 738.4898 cm
+q
+.356863 .247059 .878431 RG
+n 0 .45 m 136.86 .45 l S
+n 240.74 .45 m 390.8 .45 l S
+BT 1 0 0 1 0 1.7 Tm 11.7 TL /F1 10 Tf .356863 .247059 .878431 rg (kevinsorensen523@gmail.com) Tj 0 0 0 rg ( | +62 823-6252-3523 | ) Tj .356863 .247059 .878431 rg (linkedin.com/in/kevinsorensen523) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 726.7898 cm
+q
+.356863 .247059 .878431 RG
+n 0 .45 m 107.82 .45 l S
+n 115.98 .45 m 248.82 .45 l S
+BT 1 0 0 1 0 1.7 Tm 11.7 TL /F1 10 Tf .356863 .247059 .878431 rg (kevinsorensen523.my.id) Tj 0 0 0 rg ( | ) Tj .356863 .247059 .878431 rg (github.com/kevinsorensen523) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 720.7898 cm
+Q
+q
+1 0 0 1 54.2 706.7898 cm
+q
+.35686 .24707 .87843 rg
+BT 1 0 0 1 0 2 Tm /F2 12 Tf 14 TL (Summary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 705.2898 cm
+Q
+q
+1 0 0 1 54.2 704.8898 cm
+.71059 .66118 .9453 RG
+.4 w
+n 0 0 m 498.8756 0 l S
+Q
+q
+1 0 0 1 54.2 701.8898 cm
+Q
+q
+1 0 0 1 54.2 655.0898 cm
+q
+BT 1 0 0 1 0 36.8 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Full stack engineer who has shipped an ) Tj /F2 10 Tf (AI agent to real users) Tj /F1 10 Tf (. At my company, Claude Code runs) Tj T* (unattended on our server, answering staff questions from company data through an MCP server I built. I also) Tj T* (build browser automation, from a scheduled Playwright worker to a scraper running on residential proxies.) Tj T* (Four of my systems are running today, including ) Tj /F2 10 Tf (a live SaaS) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (a university portal with 1,000+ users) Tj /F1 10 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 649.0898 cm
+Q
+q
+1 0 0 1 54.2 635.0898 cm
+q
+.35686 .24707 .87843 rg
+BT 1 0 0 1 0 2 Tm /F2 12 Tf 14 TL (Skills) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 633.5898 cm
+Q
+q
+1 0 0 1 54.2 633.1898 cm
+.71059 .66118 .9453 RG
+.4 w
+n 0 0 m 498.8756 0 l S
+Q
+q
+1 0 0 1 54.2 630.1898 cm
+Q
+q
+1 0 0 1 54.2 605.5898 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (AI and ML:) Tj /F1 10 Tf ( AI agents \(Claude Code, MCP servers\), LLM integration, browser automation \(Playwright,) Tj T* (residential proxies\), language model fine-tuning and evaluation \(BLOOM\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 592.6898 cm
+q
+BT 1 0 0 1 0 1.7 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (Frontend:) Tj /F1 10 Tf ( React, TypeScript, JavaScript, Inertia.js, Vue.js, Tailwind CSS, React Native, Ionic) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 579.7898 cm
+q
+BT 1 0 0 1 0 1.7 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (Backend:) Tj /F1 10 Tf ( Node.js \(Express\), PHP, Laravel, Python \(FastAPI, Flask, Django\), REST APIs, queue workers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 566.8898 cm
+q
+BT 1 0 0 1 0 1.7 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (Data:) Tj /F1 10 Tf ( MySQL, MariaDB, PostgreSQL, Redis, Excel, Tableau, Power BI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 553.9898 cm
+q
+BT 1 0 0 1 0 1.7 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (Tools and infra:) Tj /F1 10 Tf ( Git, PHPUnit, GitHub Actions CI/CD, Docker, AWS \(Lightsail, S3, CloudFront, Route 53\), Nginx) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 547.9898 cm
+Q
+q
+1 0 0 1 54.2 533.9898 cm
+q
+.35686 .24707 .87843 rg
+BT 1 0 0 1 0 2 Tm /F2 12 Tf 14 TL (Experience) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 532.4898 cm
+Q
+q
+1 0 0 1 54.2 532.0898 cm
+.71059 .66118 .9453 RG
+.4 w
+n 0 0 m 498.8756 0 l S
+Q
+q
+1 0 0 1 54.2 529.0898 cm
+Q
+q
+1 0 0 1 54.2 525.5898 cm
+Q
+q
+1 0 0 1 48.2 513.8898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (Software Engineer & Data Specialist) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 91.82019 0 Td (2022 \226 Present) Tj T* -91.82019 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 48.2 502.1898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (NowMe Indonesia \(B2B e-commerce\), full-time, sole engineer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 62.36019 0 Td (Tangerang, Indonesia) Tj T* -62.36019 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 54.2 501.6898 cm
+Q
+q
+1 0 0 1 54.2 477.0898 cm
+q
+BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Cut the finance team\222s daily data entry from ) Tj /F2 10 Tf (9\22610 hours to about 10 minutes) Tj /F1 10 Tf ( by building 523Hub, a) Tj T* (Laravel and React platform for sales, returns and payouts across Shopee, TikTok, Lazada and Blibli.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 440.7898 cm
+q
+BT 1 0 0 1 2 25.1 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 25.1 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built an ) Tj /F2 10 Tf (unattended Claude Code agent) Tj /F1 10 Tf ( for 523Hub that takes staff questions from a queue, reads) Tj T* (company data through my MCP server, and answers in the React app, with a short-lived token per job that) Tj T* (carries only that user\222s permissions. It also writes a morning report for each store.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 416.1898 cm
+q
+BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built a scheduled ) Tj /F2 10 Tf (Node.js and Playwright worker) Tj /F1 10 Tf ( that collects daily Shopee ad results \(views, CTR,) Tj T* (conversion, spend\) to show profit per ad.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 391.5898 cm
+q
+BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Protected financial data with duplicate detection, import validation, safe rollbacks, role-based access,) Tj T* (automated backups and ) Tj /F2 10 Tf (460+ automated tests) Tj /F1 10 Tf ( that run in GitHub Actions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 388.0898 cm
+Q
+q
+1 0 0 1 48.2 376.3898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (Product Engineer \(Side Projects\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 91.82019 0 Td (2025 \226 Present) Tj T* -91.82019 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 48.2 364.6898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (ReportPro.id, Rekona.id and Skyhaul, outside working hours) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 124.6302 0 Td (Remote) Tj T* -124.6302 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 54.2 364.1898 cm
+Q
+q
+1 0 0 1 54.2 327.8898 cm
+q
+BT 1 0 0 1 2 25.1 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 25.1 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built and run ) Tj /F2 10 Tf .356863 .247059 .878431 rg (ReportPro.id) Tj /F1 10 Tf 0 0 0 rg (, a live commission and tax SaaS for property agencies \(Laravel, MySQL, React,) Tj T* (TypeScript, a database per tenant, ) Tj /F2 10 Tf (350+ tests) Tj /F1 10 Tf (\). Moved it to ) Tj /F2 10 Tf (AWS) Tj /F1 10 Tf (: Lightsail, S3 backups, Route 53 DNS,) Tj T* (CloudFront and ACM for HTTPS, and CloudWatch alarms via SNS for downtime, memory, disk and backups.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 314.9898 cm
+q
+BT 1 0 0 1 2 1.7 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 1.7 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built ) Tj /F2 10 Tf (Rekona.id) Tj /F1 10 Tf (, which matches ) Tj /F2 10 Tf (millions of marketplace records) Tj /F1 10 Tf ( with Redis queues to find missing payouts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 302.0898 cm
+q
+BT 1 0 0 1 2 1.7 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 1.7 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built ) Tj /F2 10 Tf .356863 .247059 .878431 rg (Skyhaul) Tj /F1 10 Tf 0 0 0 rg (, a live weather-aware truck route planner in Django and React with 299 backend tests.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 298.5898 cm
+Q
+q
+1 0 0 1 48.2 286.8898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (AI and Automation Projects) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 11.7 cm
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 48.2 275.1898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (Freelance and personal work) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 124.6302 0 Td (Remote) Tj T* -124.6302 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 54.2 274.6898 cm
+Q
+q
+1 0 0 1 54.2 250.0898 cm
+q
+BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built ) Tj /F2 10 Tf (Dyroth) Tj /F1 10 Tf (, a WhatsApp bot that uses AI to read invoice photos and PDFs, checks that the totals add up,) Tj T* (skips duplicates and saves each group\222s records to its own Google Sheet.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 225.4898 cm
+q
+BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf 0 0 0 rg (Built a ) Tj /F2 10 Tf (GrabFood scraper) Tj /F1 10 Tf ( that collected the menu, prices and promo prices of every outlet of a multi-outlet) Tj T* (merchant, and moved it to ) Tj /F2 10 Tf (residential proxies) Tj /F1 10 Tf ( after a single IP kept getting blocked.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 221.9898 cm
+Q
+q
+1 0 0 1 48.2 210.2898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (Lead Full Stack Developer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 64.57019 0 Td (Jan 2025 \226 Sep 2025) Tj T* -64.57019 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 48.2 198.5898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (Faculty of Engineering and Informatics, Universitas Multimedia Nusantara) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 72.95019 0 Td (Tangerang \(Hybrid\)) Tj T* -72.95019 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 54.2 198.0898 cm
+Q
+q
+1 0 0 1 54.2 173.4898 cm
+q
+BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+.356863 .247059 .878431 RG
+n 140.49 12.15 m 197.18 12.15 l S
+BT 1 0 0 1 11 13.4 Tm 11.7 TL /F2 10 Tf 0 0 0 rg (Led a team of three) Tj /F1 10 Tf ( to build ) Tj .356863 .247059 .878431 rg (inf.umn.ac.id) Tj 0 0 0 rg (, a Laravel portal used by ) Tj /F2 10 Tf (1,000+ students and lecturers) Tj /F1 10 Tf (, with) Tj T* (campus single sign-on and a CMS for staff, then handed it over to the university\222s IT team.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 169.9898 cm
+Q
+q
+1 0 0 1 48.2 158.2898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (Laboratory Teaching Assistant) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 62.90019 0 Td (Aug 2024 \226 Aug 2025) Tj T* -62.90019 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 48.2 146.5898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (Universitas Multimedia Nusantara) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 62.36019 0 Td (Tangerang, Indonesia) Tj T* -62.36019 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 54.2 146.0898 cm
+Q
+q
+1 0 0 1 54.2 121.4898 cm
+q
+BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.4 Tm /F1 10 Tf 11.7 TL (Taught Database Systems \(MySQL\), Machine Learning \(SVM and boosting to CNNs, k-fold validation\) and) Tj T* (Cross-Platform Development.) Tj T* ET
+Q
+Q
+1 0 0 1 0 -11.7 cm
+q
+1 0 0 1 54.2 127.1898 cm
+Q
+q
+1 0 0 1 54.2 113.1898 cm
+q
+.35686 .24707 .87843 rg
+BT 1 0 0 1 0 2 Tm /F2 12 Tf 14 TL (Research) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 111.6898 cm
+Q
+q
+1 0 0 1 54.2 111.2898 cm
+.71059 .66118 .9453 RG
+.4 w
+n 0 0 m 498.8756 0 l S
+Q
+q
+1 0 0 1 54.2 108.2898 cm
+Q
+q
+1 0 0 1 54.2 83.68976 cm
+q
+BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+.356863 .247059 .878431 RG
+n 11 12.15 m 480.11 12.15 l S
+n 11 .45 m 35.45 .45 l S
+BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf .356863 .247059 .878431 rg (Leveraging the BLOOM Model for Enhanced Detection of Hate Speech in Indonesian-English Code-Mixed) Tj T* (Texts) Tj 0 0 0 rg ( \(conference paper, first author, ICBDA 2026, IEEE\)) Tj T* ET
+Q
+Q
+Q
+q
+1 0 0 1 0 -17.3 cm
+q
+1 0 0 1 54.2 83.68976 cm
+q
+BT 1 0 0 1 2 13.4 Tm /F1 8 Tf 9.6 TL 0 0 0 rg (\177) Tj ET
+.356863 .247059 .878431 RG
+n 11 12.15 m 448.43 12.15 l S
+n 11 .45 m 114.91 .45 l S
+BT 1 0 0 1 11 13.4 Tm 11.7 TL /F1 10 Tf .356863 .247059 .878431 rg (Enhancing Hate Speech Detection in Mixed-Language Texts: A Comparative Study of BLOOM and) Tj T* (XLM-RoBERTa Models) Tj 0 0 0 rg ( \(conference paper, co-author, ICCAE 2025, IEEE\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 77.68976 cm
+Q
+q
+1 0 0 1 54.2 63.68976 cm
+q
+.35686 .24707 .87843 rg
+BT 1 0 0 1 0 2 Tm /F2 12 Tf 14 TL (Education) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.2 62.18976 cm
+Q
+q
+1 0 0 1 54.2 61.78976 cm
+.71059 .66118 .9453 RG
+.4 w
+n 0 0 m 498.8756 0 l S
+Q
+q
+1 0 0 1 54.2 58.78976 cm
+Q
+q
+1 0 0 1 48.2 47.08976 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F2 10 Tf 11.7 TL (B.Sc. in Computer Science, GPA 3.55/4.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 83.47019 0 Td (Aug 2021 \226 2025) Tj T* -83.47019 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 48.2 35.38976 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F3 10 Tf 11.7 TL (Universitas Multimedia Nusantara) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.2354 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 10 Tf 11.7 TL 62.36019 0 Td (Tangerang, Indonesia) Tj T* -62.36019 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+ 
+Q
+
+endstream
+endobj
 xref
 0 22
 0000000000 65535 f 
@@ -1450,12 +1450,12 @@ xref
 0000002220 00000 n 
 0000002433 00000 n 
 0000002644 00000 n 
-0000016331 00000 n 
-0000016386 00000 n 
-0000016494 00000 n 
-0000016607 00000 n 
-0000016723 00000 n 
-0000017067 00000 n 
+0000016358 00000 n 
+0000016413 00000 n 
+0000016521 00000 n 
+0000016634 00000 n 
+0000016750 00000 n 
+0000017094 00000 n 
 trailer
 <<
 /Size 22
@@ -1464,5 +1464,5 @@ trailer
 /ID [ <e8f16fa5927f2d74a14d822d8c118766> <e8f16fa5927f2d74a14d822d8c118766> ]
 >>
 startxref
-30781
+30863
 %%EOF
